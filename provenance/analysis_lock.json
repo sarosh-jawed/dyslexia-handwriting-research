@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-22T08:34:18.067972+00:00",
+  "stage": "all25 paired predictions saved; before aggregate test metrics",
+  "protocol_sha256": "cd2575e1d65feea839de0badf2e3fb3059f132467e330676bb46b230aab0fb55",
+  "analysis_source_sha256": {
+    "src/analyze_replication.py": "1c5063a52dc4bb8687337c986a45ba3a4befa6208a6dd212bd09a1a71b5cdbf0",
+    "src/accepted_statistics.py": "1e26da133b9631c7b607ebac4c05f3b2318d3116da5b8dc8a0376a16c039fad4",
+    "src/independent_replication_qc.py": "643cb53fcf7e428a43c587b605552de75b45d1a012d4667544e5f5d13679c496"
+  },
+  "recovery_annotation": {
+    "this_is_a_regenerated_analysis_lock": true,
+    "original_pre_outcome_lock_raw_file": "lost in temporary reset; existence recorded in pre-reset Work execution",
+    "pre_outcome_source_checkpoint_matches": {
+      "src/analyze_replication.py": true,
+      "src/accepted_statistics.py": true
+    },
+    "all_primary_seed_means_match_pre_reset_executed_values": true,
+    "training_lock_is_original_unchanged": true
+  }
+}

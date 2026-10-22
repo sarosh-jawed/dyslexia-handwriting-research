@@ -1,0 +1,1814 @@
+[
+  {
+    "path": "CHECKPOINT_STATE.json",
+    "sha256": "0035c182e44c78fe0504ea4f5f5a248675a3be1c09049260d50875e1075eace3",
+    "bytes": 1846,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "Dyslexia_Pass5_Hybrid_QC.md",
+    "sha256": "5b5ed1461c0c215a732e9b5f505660804dbe7da072d0f75adb68510c750c39a4",
+    "bytes": 3625,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "Dyslexia_Pass5_Hybrid_Results.csv",
+    "sha256": "e0c4419701ce63119fdb32339c79b5fcd817c7b29cf0b09995a88263dc0e2719",
+    "bytes": 7950,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "Dyslexia_Pass5_Hybrid_Results_and_Methods.md",
+    "sha256": "34b68ac6ad273fe3e8276c5322aa747dc14018afad687eab8506a455be0a4201",
+    "bytes": 11579,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "README.md",
+    "sha256": "c017b94a81228fd2b9bba5f2fdb3e9a17fc0349ff3c030b210a55b102a7234e1",
+    "bytes": 6397,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "README_FOR_DR_TAUFIQUE.md",
+    "sha256": "872194c4b01ab2c58866d25c5d7db4e21bcbd9886af105f6d04a08f29d25896c",
+    "bytes": 2265,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "controls/fold0/history.json",
+    "sha256": "ec8a864072d8c7a6dc2afef59cdb1d6d0e93d6026e1e9fa3570fb6a1ff4aebbc",
+    "bytes": 5295,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold0/predictions.npy",
+    "sha256": "1085e2ab1598294066b831e2d6c5f532b06584f73614cbc9759608cbfb99f582",
+    "bytes": 10632,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold0/probabilities.npy",
+    "sha256": "41d26c916cf4b9a2c36b873d8c1ab5c8a88af0c5f0e4be3353ced296e0be979b",
+    "bytes": 15884,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold0/restored_model_weights.npz",
+    "sha256": "42db4d6f520f4e8849fb7e56b45811984c51d0588f144b17f30c29f54166e04a",
+    "bytes": 2844071,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold0/sample_indices.npz",
+    "sha256": "120e6f02d326e6affb594dc0fbf0519719c16261e0f1eabd32542ce06bc6652f",
+    "bytes": 11017,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold0/status.json",
+    "sha256": "e7b7b56f95cc347ed79ff702559c18ae2e470e4b698ce12180817159aa831aea",
+    "bytes": 1810,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold1/history.json",
+    "sha256": "46404c61b1f58d34124398130dbb4f37d4a4fbcd870c1f6eef1e3c41af6f3d15",
+    "bytes": 5069,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold1/predictions.npy",
+    "sha256": "eac0fe1469e4ff71df378c4399a0f491327207e4c90246c9c02b5dfa2c31e8f4",
+    "bytes": 10624,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold1/probabilities.npy",
+    "sha256": "6e2d4c5209b557ee508ddfbe5e28021753307044f5292ce4041fc8c0244c4101",
+    "bytes": 15872,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold1/restored_model_weights.npz",
+    "sha256": "91638193ce6ae628074c4081c8cbeecc29c8049c72a3d9688214135ec1348128",
+    "bytes": 2844174,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold1/sample_indices.npz",
+    "sha256": "94d2b6bced79e79f6192560802bd1c9fc8da234f910416c89e090483d7057be0",
+    "bytes": 11016,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold1/status.json",
+    "sha256": "054bcc01646594a0ae13268498bc34241105d87b6ac9906613d0ab09980179d0",
+    "bytes": 1800,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold2/history.json",
+    "sha256": "3b5bd95791ffc5205994b9c7cbc9600ed1541428640a424b1c8ea1530b0b5874",
+    "bytes": 4231,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold2/predictions.npy",
+    "sha256": "b779af34b73c3a4d047737f49d6011ced25cb192f7eddb22813e67d6afa8757d",
+    "bytes": 10624,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold2/probabilities.npy",
+    "sha256": "3fac79c51441beb1029255b0ac2397b70df7ccf787799bc6fdfaa2615013c566",
+    "bytes": 15872,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold2/restored_model_weights.npz",
+    "sha256": "2f1e2b816e0256b28615c9e02258878fdd3c7d9f96f8efbf4c053550b327a08b",
+    "bytes": 2843764,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold2/sample_indices.npz",
+    "sha256": "22e8996ea4c7c20a8184e4695c97c25c8e0ad60e9ac2cf183670d4a705752662",
+    "bytes": 11001,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold2/status.json",
+    "sha256": "16e0d0e4756b4942dfbbbd26cbc67ed27bdce260deb96d19fd4125420ccea2d7",
+    "bytes": 1812,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold3/history.json",
+    "sha256": "949255fa9a0b06dd018872d36a4a96bac1b7d74a2b550dab1f89df6098a75152",
+    "bytes": 5280,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold3/predictions.npy",
+    "sha256": "4f1c356f4edfe86f8532c977574b60d9c4029c96c8ca252bfecd202d4814bbe0",
+    "bytes": 10624,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold3/probabilities.npy",
+    "sha256": "89d98f5c5467e6836bb9f0f711cc52c6ddcbed0c4a8d3a89aa68b50f168aca7e",
+    "bytes": 15872,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold3/restored_model_weights.npz",
+    "sha256": "4d5e60f88426971349ed5ef2899f9dfbdaa8b38eece6a2255dd2032457bc7fda",
+    "bytes": 2843616,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold3/sample_indices.npz",
+    "sha256": "d81af7b4b0565d5e9be7f8eabb6e2de51d457c0792270b4c4b6fd59e9dac710b",
+    "bytes": 11007,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold3/status.json",
+    "sha256": "bbad254c8a9d74d255243ebcc012283b768d72a575023c0487a165eebfa6c877",
+    "bytes": 1810,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold4/history.json",
+    "sha256": "e7a8a1b090b2e7f1e7f03e41dacd35ab1fb59cf385e057b85f61b837958fdaea",
+    "bytes": 4233,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold4/predictions.npy",
+    "sha256": "25cb41e39ee13f041a1f153cdc1b8af8dc4db66973a5a7d845b874037bded8ff",
+    "bytes": 10640,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold4/probabilities.npy",
+    "sha256": "0db0986db6583e9820e7036e13d7d3996528c320afb495a577534400b3abc5a6",
+    "bytes": 15896,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold4/restored_model_weights.npz",
+    "sha256": "0d8701212f8a9622cfca9a7edd3b9bd3eee44bfb18894318f94812ff0829550e",
+    "bytes": 2843761,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold4/sample_indices.npz",
+    "sha256": "8a5d002df5dd1a6defc4ecc8b5e82484810a4d5646c6be73c5c8b3baa567e8a7",
+    "bytes": 11013,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/fold4/status.json",
+    "sha256": "b6b8adb89039a15ec1a2b5940f44967dd290797cdec2b9502eba1990fbdcac9c",
+    "bytes": 1812,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/translation_oof_predictions.npy",
+    "sha256": "d9c8607806006a7d3cf021ccafa4f64a5821c12bfcd5c8b2f7d2e19f9a9ce17c",
+    "bytes": 52632,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "controls/translation_oof_probabilities.npy",
+    "sha256": "3974d0b05e2d9965ee125d4e8eb707201b0f057d218113288fa5742e4ffa25fc",
+    "bytes": 78884,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "data/X28.npy",
+    "sha256": "fb5c15606fa2962d862443ed396cd4beecdf5da8084e1ce8e7e224eda5d36bf3",
+    "bytes": 5145520,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "data/fold.npy",
+    "sha256": "e49d77582ec343a4e4fa9a546b3759de7163f9dae8302821639189145d271900",
+    "bytes": 52632,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "data/subset.csv",
+    "sha256": "26532b19ed342d55d1eeacfcc7c47565d0f2f93e3ff1fadba1776a331e561473",
+    "bytes": 1490554,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "data/y.npy",
+    "sha256": "8ee3569ff9278ea3651a995aa8c788aad0881a8adb34cd944a4a19c88b218c33",
+    "bytes": 52632,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "figures/01_architecture.pdf",
+    "sha256": "32872b150f0967cfcb6a85917b9a735b99f2f286ccc2250290e0bd52a77b12c5",
+    "bytes": 22657,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/01_architecture.png",
+    "sha256": "906804c54d9dc13e8e4a5f65f36ab3edd60c04d36557fb77e67dbb77fdd14764",
+    "bytes": 637690,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/01_architecture.svg",
+    "sha256": "8346cb4ea04e853f1309c6081ba56e5334a46439ae2443f1a1dd0d3ce1a97b3e",
+    "bytes": 10010,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/02_paired_fold_performance.pdf",
+    "sha256": "b33ad5ae37336cd8775cdfe07962b14babc0f39d68ae015d433be05677f5a202",
+    "bytes": 17362,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/02_paired_fold_performance.png",
+    "sha256": "9043bea0801fcf77d6fe7d3012a2f2b8865f9ee6782d8b05750e7943f101b142",
+    "bytes": 411607,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/02_paired_fold_performance.svg",
+    "sha256": "e7d4ee973e582b2c8bc60dae9ce3fe440e577edae5c04573cb71b22a6dca087b",
+    "bytes": 27856,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/03_confusion_matrices.pdf",
+    "sha256": "0dc518826d308423b6aedbd6a7bf92c40eaab26d520d984490cdb27b903173af",
+    "bytes": 15081,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/03_confusion_matrices.png",
+    "sha256": "ad969bb1c387706a7cff3469dddc81a78047ed1c47bef2938508a4e06867b9a6",
+    "bytes": 501639,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/03_confusion_matrices.svg",
+    "sha256": "6f435a79753e6eab0e9f5026a6f5fba007e4dafb11b49016681f399874372473",
+    "bytes": 18562,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/04_class_recall.pdf",
+    "sha256": "90883a5fdab04c18956b8886cc069a3b2a653c55990ded57e569b1df03e67501",
+    "bytes": 14170,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/04_class_recall.png",
+    "sha256": "f5428d9118763b7d949689dda1aea5e2d0df2a64557d87386411fcd96dd16ca3",
+    "bytes": 265884,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/04_class_recall.svg",
+    "sha256": "5fc5d034bf274e1a0da4a66ef4a90833d125d50487f3a81aa29a7636d221088c",
+    "bytes": 17332,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/05_attention_ablation.pdf",
+    "sha256": "90e7d24e7233eaf9181b3844cb9392b73c68525a9049ea5f647de166da21f4d6",
+    "bytes": 15966,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/05_attention_ablation.png",
+    "sha256": "075b08ac45681b5cd41b325779d5d90fcaa7bdab636e9abb796083964911cc10",
+    "bytes": 308013,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/05_attention_ablation.svg",
+    "sha256": "76d09c851ae57834de52cd964ac2615d08819667f12425290cdd6e7583a7f25f",
+    "bytes": 17585,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/06_conditional_uncertainty.pdf",
+    "sha256": "aa42b4ff090d648df9b5bc4dc131ac2537f1a39c4afca991a7be385e6d4cd924",
+    "bytes": 15774,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/06_conditional_uncertainty.png",
+    "sha256": "d8194d2685af08f59e1ef5d4feb4d58bdbe1ceab2bf36e1c81bb7aa263c74713",
+    "bytes": 353757,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/06_conditional_uncertainty.svg",
+    "sha256": "88d1888e879a50b4f0de5ed89bbbf4814cf92f5089bc63cec380687180dea72d",
+    "bytes": 10858,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/07_costs.pdf",
+    "sha256": "77210e009143da7a970f0ffcb3c6dd4dbd11362732e6c949249d59760e7bca1e",
+    "bytes": 16002,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/07_costs.png",
+    "sha256": "b74ffd5f4e23e382bfaa357f8ad0775d284c5f1ccce4af4d41ae7954ee51feae",
+    "bytes": 453919,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/07_costs.svg",
+    "sha256": "50cb4d4428793e859d21b00e4a4aa72b439407b48829d0d226af29468c6025aa",
+    "bytes": 34957,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/FIGURE_CAPTIONS.md",
+    "sha256": "404f7bc81d7f8088c329d55bff506c222af7cefaa47b27b0ae9c8ba13069775d",
+    "bytes": 2550,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/FIGURE_DEPENDENCIES.json",
+    "sha256": "7683fa8bcc64025ba6356c69f3ec63d42c3ded1ca65eee3ccbc81ff9eac6e982",
+    "bytes": 713,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/README_EXPORT.md",
+    "sha256": "8f4b2f91bf8d589a76f1a2a59c0ed12fa5567d1559500392421c19355b9f31ed",
+    "bytes": 592,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "figures/export_figures_reliably.py",
+    "sha256": "0d087533b8a18e54c15396419f57995a44368d6d9177504d9ac908a389226123",
+    "bytes": 1431,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "protocol.json",
+    "sha256": "d829e4e5cb7ee87396c5a0bd7907653f44d6924aee5ef574c735f386baa644b2",
+    "bytes": 3048,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/analyze.log",
+    "sha256": "6c9374029c1dc1c589497d2b131033fefdeb18df1430269ef337898279418306",
+    "bytes": 4579,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/candidate_selection.json",
+    "sha256": "d80539d6d58ad99237f94d42521ef5e33ffa1aa93412ccb5b0d9bfec8427a352",
+    "bytes": 437,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/compute_accounting.json",
+    "sha256": "a86a6aad2bb23646e5251b9bada523b41aa9ce77a8d94ed42fa7377744c2a98a",
+    "bytes": 2865,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/environment_freeze.txt",
+    "sha256": "7fc726d9f8cba82c613e5fd1072cbb2027e86ac3727feb13eb65034b7de5c666",
+    "bytes": 1892,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/evaluate.log",
+    "sha256": "7cd49844e5510200f23ecd91d6947672216d152d8f2dd1c8d77d8f0cb833b1e8",
+    "bytes": 1996,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/evaluation_lock.json",
+    "sha256": "e14f7143b766688071dc3e923b2f6f908662f1b77b0532aa7726c771fe380725",
+    "bytes": 5079,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/figure_export_recovery.json",
+    "sha256": "0148e395f4b8f9587ae33ab03d35be6fdb48df4c6141eabf959aaf55f8cd3a4a",
+    "bytes": 658,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/figure_mechanical_qa.json",
+    "sha256": "4cfdc35d47773fb77e5669e52ca8d4a4e99038e9c17502be15891c0369d52850",
+    "bytes": 3704,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/figure_qa.json",
+    "sha256": "eca00fded86988532c811397118f13a36a623f5b019ad15ef0ead8f1eb1b2405",
+    "bytes": 4166,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/figure_qa_final.log",
+    "sha256": "b34f7287a37f228016ed40a2e48f7896b12fa283ac31ac57052d631951586c9e",
+    "bytes": 102,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/final_evaluation_hardware.json",
+    "sha256": "083cddce9b31b0d4f9b7946b3f932042cac77aecd196cf45c63639696d1e8572",
+    "bytes": 129,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/hardware.json",
+    "sha256": "a255dab62e113fb6c4b5dcaf75a1537505899faf23531631107853071c33b4a3",
+    "bytes": 282,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/hardware_recovery.log",
+    "sha256": "6494b6199662f4b4a51d76754a54c21400e0e72b4241559a92b5bea267b01b31",
+    "bytes": 166,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/hardware_recovery_amendment.json",
+    "sha256": "c6f260165db285bfed4db804087adb0441dfc5e2cd7241e5fe158433f7ef683b",
+    "bytes": 887,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/independent_metric_qc.json",
+    "sha256": "26b7316753ff06737e0eb68efdc52fe699152b14eac148958e1e27cdf89773f3",
+    "bytes": 31115,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/independent_qc.log",
+    "sha256": "96ddedebe6d6ab32ebcdab9a0230788c36e819ae5d228834773b359516d81ee2",
+    "bytes": 38,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/initial_figure_export_failure.log",
+    "sha256": "4dd366bb3cc5b720fdcccc1c4e905ad6a354119977f15d75836dbe5c4a9861f9",
+    "bytes": 2198,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/input_verification.json",
+    "sha256": "f73d44e3ca37c35c5a5a90ba6167e66d63eda77113adbc5ef3743579c4d0f2e6",
+    "bytes": 516,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/interrupted_A1_fold1/execution.log",
+    "sha256": "6f16c6204e49abc5ef891bd3ecac946188780b14f3428e404a2fe329b14560d6",
+    "bytes": 5149,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/interrupted_A1_fold1/history.json",
+    "sha256": "8629687e13455a786c7b1f1bff3b7738cacd9a93bacd1da18658a7ab35d19751",
+    "bytes": 3183,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/interrupted_A1_fold1/sample_indices.npz",
+    "sha256": "94d2b6bced79e79f6192560802bd1c9fc8da234f910416c89e090483d7057be0",
+    "bytes": 11016,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/interrupted_A1_fold1/status.json",
+    "sha256": "067fdcc3ee1e60e87fff12775a7ae3cd3af6b8b2f09f8e158b174e0e72b5f7a2",
+    "bytes": 143,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/interruption_recovery.json",
+    "sha256": "30c815cc059043ad45a44b946e5e24a6f859c2a049b9a057770efc2bd131dee4",
+    "bytes": 513,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/job_events.jsonl",
+    "sha256": "6ea0f0d881a71104870b8467edaed8db6b7cf9ed89028f63a50f4ccd38852ca1",
+    "bytes": 2395,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/pass2_config.json",
+    "sha256": "8b5cfcee5d1d867d986f8d7744d4eb3330d9a1b471a3a3814dc19c078725f632",
+    "bytes": 1904,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/pre_smoke_lock.json",
+    "sha256": "54fee3ae552e282422b6045c76ea672da40f37b4700fa5003a91db80e15272c3",
+    "bytes": 854,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/preflight.json",
+    "sha256": "7000c8c81f3931fb60fb6762f108bd03f93a3a17807cc7c85bc95972acdd773d",
+    "bytes": 2505,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/preflight.log",
+    "sha256": "e34d0d0144cba27be9837251661e15ad0c08afa765d68c0616d7a1d17c3b6da1",
+    "bytes": 7721,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/preflight_before_interruption.json",
+    "sha256": "dd815bca6c34b5cf07f5281e17650be00224d9e760e790f73db94dfe630c5776",
+    "bytes": 2415,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/prior_qc/Dyslexia_Pass2_Independent_Audit.json",
+    "sha256": "7c67986bc1d12eaf8ed3e3e069975f05e0fd3336095d1be679935be70e67339b",
+    "bytes": 1792,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/prior_qc/Dyslexia_Pass2_Independent_Scientific_QC_2026-10-21.md",
+    "sha256": "06dceb1e7adbffe8a18f515ad76865788acf995d8a7b8eb14f3bfb965bd0bb1e",
+    "bytes": 6378,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/prior_qc/verify_dyslexia_pass2_independent.py",
+    "sha256": "cdae4be123055f3bea8775b61522a749b837f9e0acdf8342063175ff9aa1ed61",
+    "bytes": 6818,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/protocol_lock.json",
+    "sha256": "dbcbfa51599351e93589f45ea6cddc40bb6299231729d70b0afe02d384cad8db",
+    "bytes": 1009,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/recovery_hardware_check.json",
+    "sha256": "c8001b9a8a28e00e9ffe5a529a7dd7015738b21c0a527b86d7d4c637de585393",
+    "bytes": 238,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/recovery_missing_dependency_attempt.log",
+    "sha256": "e50a62d929297836ccb6d6ca1ab503f3d6eef471d509442b9df5df0ddddfe89e",
+    "bytes": 304,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/recovery_preflight.log",
+    "sha256": "44abdf95e6e3ac80309fa717b30be51d7572f8c489f4a73ff90497ccb106d927",
+    "bytes": 7213,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/recovery_unit_tests.log",
+    "sha256": "9ca21ec65930f4e5fb87024b5d1dcacfe6ec52933868eac0bc1331bc8fadc794",
+    "bytes": 1755,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/report_editorial_note.json",
+    "sha256": "cd1db4ab3594325e203e188289a6eb88b10c7d4e8ea9d2481cca236ec41e933c",
+    "bytes": 337,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/second_hardware_recovery.log",
+    "sha256": "c8ada4f0eed497880736a35b752c6b2e88eea2916d390f18a95706edd348f766",
+    "bytes": 82,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/second_hardware_recovery_amendment.json",
+    "sha256": "d926019bf2e8ce7c292648a0a892c38098f09672fb413d807a49559c211e7149",
+    "bytes": 763,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/second_interrupted_H1_fold3/execution.log",
+    "sha256": "c1b3b2ee61b3ae24ca89d28f2650338b7f129668cd3a070ec0d30446652e0caf",
+    "bytes": 3749,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/second_interrupted_H1_fold3/history.json",
+    "sha256": "59a2ac26d8ad0a6c48c620d3233ef883e82ffd2d3f78b356055b2001bb1c0c68",
+    "bytes": 1717,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/second_interrupted_H1_fold3/sample_indices.npz",
+    "sha256": "d81af7b4b0565d5e9be7f8eabb6e2de51d457c0792270b4c4b6fd59e9dac710b",
+    "bytes": 11007,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/second_interrupted_H1_fold3/status.json",
+    "sha256": "2af80600895b4bbcdd28b7be3c0bbcb4f2122353e03e44b804eae26a7ce814cf",
+    "bytes": 143,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/second_recovery_environment_freeze.txt",
+    "sha256": "7fc726d9f8cba82c613e5fd1072cbb2027e86ac3727feb13eb65034b7de5c666",
+    "bytes": 1892,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/second_recovery_install.log",
+    "sha256": "ebc65c0a3767bf8a3b7afdf6e5b1b692297357cb834d92833bd5fccf4705ae46",
+    "bytes": 14360,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/smoke.log",
+    "sha256": "0c406ffac19bcef69a00796e6157ae42aea8230a877975f830acd665f67ebf2f",
+    "bytes": 1917,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "provenance/unit_tests.log",
+    "sha256": "534ba39d6d923f6c62ed139eb8a79ac50f57072f9a3dcffa41393b6bac72151d",
+    "bytes": 1755,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "reports/CONTROLLING_BRIEF.md",
+    "sha256": "5885aa6394650235f5c063ac75b09e75c1d2aa4ec7caf464df2f22b6ebcf5a11",
+    "bytes": 18094,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "reports/RESEARCH_RATIONALE.md",
+    "sha256": "9d380c0a6ad4e1806623d8818678d3dc1e64ed75355aa7ab83974e88f62f4f62",
+    "bytes": 3135,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "reports/finalize_artifacts.py",
+    "sha256": "d9fbbb3013158faec87abeeac8c7a4b94ce1f8506aa0811d4e09a991b18aaa4f",
+    "bytes": 1423,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "113037dd65730c6733711d568b58fcc1095a71d8dba5462c69ddf7a00d5a03fa",
+    "bytes": 150,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold0/execution.log",
+    "sha256": "57b86d021988ae22e2b6b3bd30b11f039fd2e165bc183f4bd2f62d4bddfd19cc",
+    "bytes": 10824,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold0/history.json",
+    "sha256": "37b5940f7c091466c39dc2bad35baf841070aeab10722ee408f0aa18bd3f3a16",
+    "bytes": 8331,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold0/sample_indices.npz",
+    "sha256": "120e6f02d326e6affb594dc0fbf0519719c16261e0f1eabd32542ce06bc6652f",
+    "bytes": 11017,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold0/status.json",
+    "sha256": "faf291dcfb4ba9dbccd1104d670b1c7b1f8658d5e883ef9e6b672af38abc6be2",
+    "bytes": 800,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold0/validation_probabilities.npy",
+    "sha256": "e5f8d2074a06c5e63c9df54198c465b8c4576a3884a59739f9b509e2e2316cc0",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold0/weights.npz",
+    "sha256": "c67471b042e99affb5f863ad2e91ee7eb184aff07b3c4fe16b6cfe0565ed7f57",
+    "bytes": 3266006,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold1/execution.log",
+    "sha256": "d79ad237cd1b55cb3297f570908221bbbdca3d27abbbcb29b62c31a1ffde59f8",
+    "bytes": 8002,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold1/history.json",
+    "sha256": "ac69ddf67c2f88198a2a552c1e63eb10511c4747a5ac213bb392ef062a9f562a",
+    "bytes": 5373,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold1/sample_indices.npz",
+    "sha256": "94d2b6bced79e79f6192560802bd1c9fc8da234f910416c89e090483d7057be0",
+    "bytes": 11016,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold1/status.json",
+    "sha256": "8653a185c7d060a376d9c40650f9b06b41e83bb40c29d41ffcba5987278b5e35",
+    "bytes": 804,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold1/validation_probabilities.npy",
+    "sha256": "bb7274b025f8671e2f161980e70704be9f519868495f462c84319482db947432",
+    "bytes": 9140,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold1/weights.npz",
+    "sha256": "e6984cbca6e1307fd88b165ff3eed4ade993d6c45464d2dbb8f3436f9153467b",
+    "bytes": 3266532,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold2/execution.log",
+    "sha256": "1f0dc029a313c4c5143f4f0f6e16616c0a4f4e7a835387450b0d0a3230f14cb2",
+    "bytes": 9622,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold2/history.json",
+    "sha256": "92931d1f36ab9d817c773162e20015d45c1a20055482890fa71835acaafe0ad7",
+    "bytes": 7073,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold2/sample_indices.npz",
+    "sha256": "22e8996ea4c7c20a8184e4695c97c25c8e0ad60e9ac2cf183670d4a705752662",
+    "bytes": 11001,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold2/status.json",
+    "sha256": "ae0c57554cc55b6e8e8ffacab98fe17759f90bc38f06a51fa63a85782db284ba",
+    "bytes": 801,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold2/validation_probabilities.npy",
+    "sha256": "4e2c15f9a14f87b83c46e3c769df67942c560796b7b3f1f4e8531eb399b6977d",
+    "bytes": 9140,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold2/weights.npz",
+    "sha256": "51dc7747666210d6bdb9a169a0881104bcf09ebf435b793783b6480d9c1ff8f9",
+    "bytes": 3263704,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold3/execution.log",
+    "sha256": "a4ca63d69ef898492800ef0000f7848779138957c8aaecdfb5bff2a4ffbe6b9b",
+    "bytes": 9642,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold3/history.json",
+    "sha256": "a6b170f3a785e7f9ccf448475046d32f12a1d2315263d7900dc2ebe9b8d6d918",
+    "bytes": 7095,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold3/sample_indices.npz",
+    "sha256": "d81af7b4b0565d5e9be7f8eabb6e2de51d457c0792270b4c4b6fd59e9dac710b",
+    "bytes": 11007,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold3/status.json",
+    "sha256": "e05c97681f57fb43b40458ae6f4ac7104657e100b407121a410ec093ec2eee25",
+    "bytes": 799,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold3/validation_probabilities.npy",
+    "sha256": "7133cf803fb7523e54a497317fe45d80fc0463b7248f9227970df231316e2875",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold3/weights.npz",
+    "sha256": "e6a2520b70d4932e31248fbf1741b24bb0916929b59d66d0947a4f4884cd6b47",
+    "bytes": 3263845,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold4/.progress.weights.h5.XdqS0y",
+    "sha256": "24a8d450307ea5da66f07104389ddafb7685ff4547b7a2b42a3cfd324dd5a942",
+    "bytes": 3407872,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold4/execution.log",
+    "sha256": "3291467cb63406ec60aa8fe0b27ecc64dba29c13af5b8e3dde51216922ebfccb",
+    "bytes": 6611,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold4/history.json",
+    "sha256": "3ad08cf7aacaaf50b67f167e30687183fc2fed082b1ec137da360dab1c84bb2c",
+    "bytes": 3921,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold4/sample_indices.npz",
+    "sha256": "8a5d002df5dd1a6defc4ecc8b5e82484810a4d5646c6be73c5c8b3baa567e8a7",
+    "bytes": 11013,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold4/status.json",
+    "sha256": "cbad74abd724edbb12f1512e847522acb87d71e818c64d98d58599dd91c8eda4",
+    "bytes": 799,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold4/validation_probabilities.npy",
+    "sha256": "a314a528b4e08e6ae310aeef1659a97adcb0e707701fdf582e1b7fdb82d5e86e",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1/fold4/weights.npz",
+    "sha256": "efc00cc4cc74fe4a2551112e5141efec31ca055c085f2ed9296e66445a32478e",
+    "bytes": 3264400,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold0/REUSED_POINTER.json",
+    "sha256": "014e924966b2fdcb9501084b234ea5c10028808c930b3ad82e6817611372e208",
+    "bytes": 33,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold0/execution.log",
+    "sha256": "57b86d021988ae22e2b6b3bd30b11f039fd2e165bc183f4bd2f62d4bddfd19cc",
+    "bytes": 10824,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold0/history.json",
+    "sha256": "37b5940f7c091466c39dc2bad35baf841070aeab10722ee408f0aa18bd3f3a16",
+    "bytes": 8331,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold0/sample_indices.npz",
+    "sha256": "120e6f02d326e6affb594dc0fbf0519719c16261e0f1eabd32542ce06bc6652f",
+    "bytes": 11017,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold0/status.json",
+    "sha256": "faf291dcfb4ba9dbccd1104d670b1c7b1f8658d5e883ef9e6b672af38abc6be2",
+    "bytes": 800,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold0/validation_probabilities.npy",
+    "sha256": "e5f8d2074a06c5e63c9df54198c465b8c4576a3884a59739f9b509e2e2316cc0",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold0/weights.npz",
+    "sha256": "c67471b042e99affb5f863ad2e91ee7eb184aff07b3c4fe16b6cfe0565ed7f57",
+    "bytes": 3266006,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold1/REUSED_POINTER.json",
+    "sha256": "a4b5269c1effd48d9a64e014c509c71930a73e6307e7b1173375ad6f7ef42285",
+    "bytes": 33,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold1/execution.log",
+    "sha256": "d79ad237cd1b55cb3297f570908221bbbdca3d27abbbcb29b62c31a1ffde59f8",
+    "bytes": 8002,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold1/history.json",
+    "sha256": "ac69ddf67c2f88198a2a552c1e63eb10511c4747a5ac213bb392ef062a9f562a",
+    "bytes": 5373,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold1/sample_indices.npz",
+    "sha256": "94d2b6bced79e79f6192560802bd1c9fc8da234f910416c89e090483d7057be0",
+    "bytes": 11016,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold1/status.json",
+    "sha256": "8653a185c7d060a376d9c40650f9b06b41e83bb40c29d41ffcba5987278b5e35",
+    "bytes": 804,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold1/validation_probabilities.npy",
+    "sha256": "bb7274b025f8671e2f161980e70704be9f519868495f462c84319482db947432",
+    "bytes": 9140,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold1/weights.npz",
+    "sha256": "e6984cbca6e1307fd88b165ff3eed4ade993d6c45464d2dbb8f3436f9153467b",
+    "bytes": 3266532,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold2/REUSED_POINTER.json",
+    "sha256": "e1d940947d3e4653d72057e6fca79340ee51caccc220015e56a4d2a80df65330",
+    "bytes": 33,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold2/execution.log",
+    "sha256": "1f0dc029a313c4c5143f4f0f6e16616c0a4f4e7a835387450b0d0a3230f14cb2",
+    "bytes": 9622,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold2/history.json",
+    "sha256": "92931d1f36ab9d817c773162e20015d45c1a20055482890fa71835acaafe0ad7",
+    "bytes": 7073,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold2/sample_indices.npz",
+    "sha256": "22e8996ea4c7c20a8184e4695c97c25c8e0ad60e9ac2cf183670d4a705752662",
+    "bytes": 11001,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold2/status.json",
+    "sha256": "ae0c57554cc55b6e8e8ffacab98fe17759f90bc38f06a51fa63a85782db284ba",
+    "bytes": 801,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold2/validation_probabilities.npy",
+    "sha256": "4e2c15f9a14f87b83c46e3c769df67942c560796b7b3f1f4e8531eb399b6977d",
+    "bytes": 9140,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold2/weights.npz",
+    "sha256": "51dc7747666210d6bdb9a169a0881104bcf09ebf435b793783b6480d9c1ff8f9",
+    "bytes": 3263704,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold3/execution.log",
+    "sha256": "419499f9709080686f9b78dc96d27cf2872d64a6362645f57d9a2a42428ef8de",
+    "bytes": 9643,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold3/history.json",
+    "sha256": "18430e854ec739245a3fc2b2392fb44cf1eb2b391d2b578e051e600ef1a69531",
+    "bytes": 7095,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold3/sample_indices.npz",
+    "sha256": "d81af7b4b0565d5e9be7f8eabb6e2de51d457c0792270b4c4b6fd59e9dac710b",
+    "bytes": 11007,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold3/status.json",
+    "sha256": "7cdc8c7b7c341aa88b548ae7ab2a3a9b60a9ca7574f7bc76c87679abf7914c4c",
+    "bytes": 800,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold3/validation_probabilities.npy",
+    "sha256": "b2923214c1209c3f96ef5b995e273d30db7d5df5ee6176e79130c1e054865b65",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold3/weights.npz",
+    "sha256": "54807f3639fb2a40944b7d1654e9589d8783a35f5c9d3c6f54be7b34c76058ae",
+    "bytes": 3264032,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold4/execution.log",
+    "sha256": "408e0f6bf3e2c4c4c49824e31bb182e1533268bd320374ff5f64f4fed7783741",
+    "bytes": 6596,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold4/history.json",
+    "sha256": "30bb13ded57249ab3d8d2b97985959cfb955bd4e9c8f1899c26c9141fe22b061",
+    "bytes": 3906,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold4/sample_indices.npz",
+    "sha256": "8a5d002df5dd1a6defc4ecc8b5e82484810a4d5646c6be73c5c8b3baa567e8a7",
+    "bytes": 11013,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold4/status.json",
+    "sha256": "e650e458dab7ed1058d803f1afa63e3f3605dee31308ae9c09e7b7d251acccb4",
+    "bytes": 799,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold4/validation_probabilities.npy",
+    "sha256": "227f1d72d8bcdddaafcdf0967641b09632045f71e3780cd1266c8a04f70cfb85",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/A1_matched/fold4/weights.npz",
+    "sha256": "8d9a1f672b8094f1de7e30138d1fdcb1ea5bdcb4c0ffdf1165ae15ed7e4c8334",
+    "bytes": 3264340,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold0/execution.log",
+    "sha256": "20a96f8c07e0b74c91519b72af175ba330f6d64f8f1074b1d8064bbf661b9d90",
+    "bytes": 9667,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold0/history.json",
+    "sha256": "bbb3485fa789f0e524bee5e469433c0b049e1c97ad763511bc98f1f73257fadc",
+    "bytes": 7114,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold0/sample_indices.npz",
+    "sha256": "120e6f02d326e6affb594dc0fbf0519719c16261e0f1eabd32542ce06bc6652f",
+    "bytes": 11017,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold0/status.json",
+    "sha256": "4c841b5a4c23c06812a6ae08a1ebf86887a6e21093209906ac3a0c9bfa79d5ea",
+    "bytes": 805,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold0/validation_probabilities.npy",
+    "sha256": "dba23e3e4d5c39d186153a79f48afdc27c7466cf8c4de1908dd5a1f66014f6bf",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold0/weights.npz",
+    "sha256": "547b48a5bc77a88c092794135ef6268fe7bc62bb1163188b6f2ecc7441992cf3",
+    "bytes": 3268568,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold1/execution.log",
+    "sha256": "56049304292a50003123cf21e0cf89d859b3a55f73639dfc3cd58e19ec7f7e6b",
+    "bytes": 7778,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold1/history.json",
+    "sha256": "c90d11df34cc6bb939fe0623811eeadcc018452885e045ba52ee942672df28d7",
+    "bytes": 5142,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold1/sample_indices.npz",
+    "sha256": "94d2b6bced79e79f6192560802bd1c9fc8da234f910416c89e090483d7057be0",
+    "bytes": 11016,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold1/status.json",
+    "sha256": "4e991e6fae6e5aa1c4203e1ef5de562dce2d8bda41e2a7feb8cd3ea0c76e322b",
+    "bytes": 800,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold1/validation_probabilities.npy",
+    "sha256": "298e0c7ef6b2d8050edde4f939784d73def32f065c754062fb533cc78492fa97",
+    "bytes": 9140,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold1/weights.npz",
+    "sha256": "9ef63ec74e6ca11e9adc690cca4b61aeb79b9522b5cddf7dfda4de255beba010",
+    "bytes": 3268571,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold2/execution.log",
+    "sha256": "d9f873a76849c51febeb52434865e5850c893217c28b926e5effb5bdd4cd74b1",
+    "bytes": 8006,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold2/history.json",
+    "sha256": "0b9ef2e20ff1fe3d3cc33ed4e29918884e259a1cd2f3c6ca8b94c323e9b240b4",
+    "bytes": 5380,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold2/sample_indices.npz",
+    "sha256": "22e8996ea4c7c20a8184e4695c97c25c8e0ad60e9ac2cf183670d4a705752662",
+    "bytes": 11001,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold2/status.json",
+    "sha256": "d4fc63fb51e95514adc14cd18e9adf4feeb0d0009039ca9e167b4a9a7d18b2a0",
+    "bytes": 801,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold2/validation_probabilities.npy",
+    "sha256": "1224134f8ce9b424472994d0fc4b6d2de48fa29bd63bf6429c10581842bb5d86",
+    "bytes": 9140,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold2/weights.npz",
+    "sha256": "91ccfec0a92db646eca2a9257e6d7664adaafa20482d2844b59ec0e2e77db320",
+    "bytes": 3265272,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold3/execution.log",
+    "sha256": "4682315bf8b09e6f3cb2447006841aba2bf8efbc6c00f9b1fdb22e8da5e60c99",
+    "bytes": 8257,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold3/history.json",
+    "sha256": "0a132ede4ee79fae14686520f8f5f8703f9644fb62d2fa21f53ef3631b19d97b",
+    "bytes": 5643,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold3/sample_indices.npz",
+    "sha256": "d81af7b4b0565d5e9be7f8eabb6e2de51d457c0792270b4c4b6fd59e9dac710b",
+    "bytes": 11007,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold3/status.json",
+    "sha256": "76e779a2d7685966a709a76e721a48e5680fa95c8f43478fb96e7f1eaf7e6ff6",
+    "bytes": 800,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold3/validation_probabilities.npy",
+    "sha256": "b7ecf9a21b52ded24de8aa8b2762d3a0bbf62d4d58d5da632bd60654839dd12a",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold3/weights.npz",
+    "sha256": "d0b020fd173d1d451a027016c42ffbdb66692ee5824e73741b18a6be010f4701",
+    "bytes": 3266115,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold4/execution.log",
+    "sha256": "dbdb1c316b057da92761bfdaa285a5596ef006832d32b7c82b2eb0f74f24b8eb",
+    "bytes": 8252,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold4/history.json",
+    "sha256": "822e8664f61d7d822659cb97aac8d877603e75c63bcfb1fb3b37c152dcdba706",
+    "bytes": 5637,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold4/sample_indices.npz",
+    "sha256": "8a5d002df5dd1a6defc4ecc8b5e82484810a4d5646c6be73c5c8b3baa567e8a7",
+    "bytes": 11013,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold4/status.json",
+    "sha256": "69a80058ed403c2cdc5870fe9e422bbd6ae8bf4a7b65cf298f46859c6e71f14e",
+    "bytes": 801,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold4/validation_probabilities.npy",
+    "sha256": "704089f0ba9d4c1b55c63f7cafa43ab463f7f8169cd2616e59b5ee8896b5faaf",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1/fold4/weights.npz",
+    "sha256": "5a2570bcce8e1f9564720a3d5fbda205cdbeb3035cf1dc5e04e3be5e468ee70e",
+    "bytes": 3267016,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold0/REUSED_POINTER.json",
+    "sha256": "78361100b2724763640be0388f1731b7b8925cdde9cc6475a0a57ecc1095e549",
+    "bytes": 69,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold0/execution.log",
+    "sha256": "20a96f8c07e0b74c91519b72af175ba330f6d64f8f1074b1d8064bbf661b9d90",
+    "bytes": 9667,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold0/history.json",
+    "sha256": "bbb3485fa789f0e524bee5e469433c0b049e1c97ad763511bc98f1f73257fadc",
+    "bytes": 7114,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold0/sample_indices.npz",
+    "sha256": "120e6f02d326e6affb594dc0fbf0519719c16261e0f1eabd32542ce06bc6652f",
+    "bytes": 11017,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold0/status.json",
+    "sha256": "4c841b5a4c23c06812a6ae08a1ebf86887a6e21093209906ac3a0c9bfa79d5ea",
+    "bytes": 805,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold0/validation_probabilities.npy",
+    "sha256": "dba23e3e4d5c39d186153a79f48afdc27c7466cf8c4de1908dd5a1f66014f6bf",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold0/weights.npz",
+    "sha256": "547b48a5bc77a88c092794135ef6268fe7bc62bb1163188b6f2ecc7441992cf3",
+    "bytes": 3268568,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold1/execution.log",
+    "sha256": "08ab9114e07f949a148d33dc4aba79a31efd41bb41995870cbe0c20381cc0c26",
+    "bytes": 8245,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold1/history.json",
+    "sha256": "8a74ff3fec5638beecfe1745d846060de7202dc97d2df65a1721a16bc49a24d9",
+    "bytes": 5632,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold1/sample_indices.npz",
+    "sha256": "94d2b6bced79e79f6192560802bd1c9fc8da234f910416c89e090483d7057be0",
+    "bytes": 11016,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold1/status.json",
+    "sha256": "a5ec612eec04cce95566160c8cc25a172362b4a2dd582393e15f6d9966549330",
+    "bytes": 799,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold1/validation_probabilities.npy",
+    "sha256": "e3e3a1854656aa3178d9d9e4ae2464af1224d0f0e69639a7838bd240c674e751",
+    "bytes": 9140,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold1/weights.npz",
+    "sha256": "23806ce40d1eba3a8c4f424963d3a0ee4e1b2414b90409aa36d7219117b9299a",
+    "bytes": 3269256,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold2/execution.log",
+    "sha256": "a58753bda38dfcd747712b94ee67e758129ea7be23b656f0479435eb3e36553b",
+    "bytes": 8006,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold2/history.json",
+    "sha256": "432d02a6aa21a22d407c80a5287e9e4648db438836547e1e779cee3b3603f2df",
+    "bytes": 5380,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold2/sample_indices.npz",
+    "sha256": "22e8996ea4c7c20a8184e4695c97c25c8e0ad60e9ac2cf183670d4a705752662",
+    "bytes": 11001,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold2/status.json",
+    "sha256": "f2412fdf5c34d0c169ef55c154366a49ac3feba23487413f3e32f725f17e7190",
+    "bytes": 801,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold2/validation_probabilities.npy",
+    "sha256": "283e0749f6e2b25aeb11a2b8bb5ff1062d2bdea0515e8295f4fa57d49341b551",
+    "bytes": 9140,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold2/weights.npz",
+    "sha256": "fb9fa7b4d3e5b5c6bb444de763b7445144360fb6b2eba78a882e57422c7afb71",
+    "bytes": 3265477,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold3/REUSED_POINTER.json",
+    "sha256": "ceaefec0918a98a72195e67816d2679614f365103c7c2b9ea42c51a30b1abb35",
+    "bytes": 69,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold3/execution.log",
+    "sha256": "4682315bf8b09e6f3cb2447006841aba2bf8efbc6c00f9b1fdb22e8da5e60c99",
+    "bytes": 8257,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold3/history.json",
+    "sha256": "0a132ede4ee79fae14686520f8f5f8703f9644fb62d2fa21f53ef3631b19d97b",
+    "bytes": 5643,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold3/sample_indices.npz",
+    "sha256": "d81af7b4b0565d5e9be7f8eabb6e2de51d457c0792270b4c4b6fd59e9dac710b",
+    "bytes": 11007,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold3/status.json",
+    "sha256": "76e779a2d7685966a709a76e721a48e5680fa95c8f43478fb96e7f1eaf7e6ff6",
+    "bytes": 800,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold3/validation_probabilities.npy",
+    "sha256": "b7ecf9a21b52ded24de8aa8b2762d3a0bbf62d4d58d5da632bd60654839dd12a",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold3/weights.npz",
+    "sha256": "d0b020fd173d1d451a027016c42ffbdb66692ee5824e73741b18a6be010f4701",
+    "bytes": 3266115,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold4/REUSED_POINTER.json",
+    "sha256": "cb6e34be986f4e9e131701d0e99120fef0cabdc6d0156765ef612c20b316b8b8",
+    "bytes": 69,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold4/execution.log",
+    "sha256": "dbdb1c316b057da92761bfdaa285a5596ef006832d32b7c82b2eb0f74f24b8eb",
+    "bytes": 8252,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold4/history.json",
+    "sha256": "822e8664f61d7d822659cb97aac8d877603e75c63bcfb1fb3b37c152dcdba706",
+    "bytes": 5637,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold4/sample_indices.npz",
+    "sha256": "8a5d002df5dd1a6defc4ecc8b5e82484810a4d5646c6be73c5c8b3baa567e8a7",
+    "bytes": 11013,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold4/status.json",
+    "sha256": "69a80058ed403c2cdc5870fe9e422bbd6ae8bf4a7b65cf298f46859c6e71f14e",
+    "bytes": 801,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold4/validation_probabilities.npy",
+    "sha256": "704089f0ba9d4c1b55c63f7cafa43ab463f7f8169cd2616e59b5ee8896b5faaf",
+    "bytes": 9128,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/H1_matched/fold4/weights.npz",
+    "sha256": "5a2570bcce8e1f9564720a3d5fbda205cdbeb3035cf1dc5e04e3be5e468ee70e",
+    "bytes": 3267016,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/A1_minus_C_bootstrap.npz",
+    "sha256": "f1ea94a4125244dd845809f5a8019b161bf681fb95d0e31d5d013f1640be1d11",
+    "bytes": 256536,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/H1_matched_minus_A1_matched_bootstrap.npz",
+    "sha256": "9b71ef252fef6c63386de0361ade8072bceda9faa7c1c287a478e6c4f06ad894",
+    "bytes": 252784,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/H1_matched_minus_C_bootstrap.npz",
+    "sha256": "c9016fe64610af9390e2283e8f00b1d6f221288dc837e539a2b1e853e1a9f4f9",
+    "bytes": 255792,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/H1_matched_minus_H1_bootstrap.npz",
+    "sha256": "375227ac1866aff9fcffce53c3b62a066349987be989cdad22303eea0b0890ce",
+    "bytes": 229199,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/H1_minus_A1_bootstrap.npz",
+    "sha256": "87c0f73a81aa45719cf8a78d960ea44e7d8c6650f32fba1182aa29e0c5b8bda9",
+    "bytes": 248635,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/H1_minus_C_bootstrap.npz",
+    "sha256": "30e4e9e908329fbacd564877b1681b28c67a3a8d405235b02605f41d7657924a",
+    "bytes": 256129,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/H1_minus_attention_off_bootstrap.npz",
+    "sha256": "59752ddd6c172469b59c284fd7c8d2ffdb926aeadd056b9a6b5b9831815ae015",
+    "bytes": 257394,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/comparisons.json",
+    "sha256": "0c2ad286e0f2a85bcc9e315f53198ae6eca22ea739c98edd525276ab59e2660b",
+    "bytes": 14191,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/component_sensitivity.csv",
+    "sha256": "c8430f891a4856aa6a42f3757bb94219dba36f133d6ec40daa91a43390750987",
+    "bytes": 1018,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/decision.json",
+    "sha256": "3ad1dc6d4e637be66b98a6b87f5321d033d81fdafbde616436971d1f32541f34",
+    "bytes": 514,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/paired_fold_differences.csv",
+    "sha256": "af68fc7d6faaf55dc51d4f6dce1c14fb767d610ead8bc7d4ef4e30873b752330",
+    "bytes": 2101,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/paired_row_predictions.csv",
+    "sha256": "3f44508078fd3490580260a2256a16dabce0a5a621c1d08a9069ef9d19e47f5b",
+    "bytes": 298004,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/pooled_metrics.json",
+    "sha256": "c7af69e2ae2b675f758e198f4e159cfbb8f76eb7c56e99c397e8a0407fc97e0c",
+    "bytes": 6899,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/analysis/source_class_metrics.csv",
+    "sha256": "5e748b63d4de6d3384ad7d12bc5025f608e5657a00629af8b59eaaae9ed29eff",
+    "bytes": 3486,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/A1_matched_oof_predictions.npy",
+    "sha256": "e47422742c9de825a2c868d620313cbbeb8399212f920854d2105fe58e15fb00",
+    "bytes": 52632,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/A1_matched_oof_probabilities.npy",
+    "sha256": "4b3184680e7488245da82d860cdebf01c0a98beb79c8e83f8542a05064f7f443",
+    "bytes": 78884,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/A1_oof_predictions.npy",
+    "sha256": "79cdb292aa92042184357783d2292e963597c22ad6a0009dfcbacb3ade599d44",
+    "bytes": 52632,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/A1_oof_probabilities.npy",
+    "sha256": "a0eed624b15128101d953db05898e5de481077ce7646834fe0b3c9e34da2218e",
+    "bytes": 78884,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/H1_attention_off_oof_predictions.npy",
+    "sha256": "c035daf2944fcc545d2d06652a4aa9846d09f2b5c64614e05dcccd4181322632",
+    "bytes": 52632,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/H1_attention_off_oof_probabilities.npy",
+    "sha256": "b0c1329f68fa95e360ba5eb244db5545ae9e59138cf4e82631f0ba612621fa62",
+    "bytes": 78884,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/H1_gate_off_oof_predictions.npy",
+    "sha256": "d9c8607806006a7d3cf021ccafa4f64a5821c12bfcd5c8b2f7d2e19f9a9ce17c",
+    "bytes": 52632,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/H1_gate_off_oof_probabilities.npy",
+    "sha256": "3974d0b05e2d9965ee125d4e8eb707201b0f057d218113288fa5742e4ffa25fc",
+    "bytes": 78884,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/H1_matched_oof_predictions.npy",
+    "sha256": "e8d2996bd445a2df62a25132b8b30074a75cd174f4dfae5adbeb1a6f51769799",
+    "bytes": 52632,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/H1_matched_oof_probabilities.npy",
+    "sha256": "93c5245645ddf3876badcdcc564faaacdb63139f91211f03bd870a013cdf84bb",
+    "bytes": 78884,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/H1_oof_predictions.npy",
+    "sha256": "02a43808e35e0f4e1e7421c8a1166c1744ff0bf58bdf94489ed503ab7ca94e90",
+    "bytes": 52632,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/H1_oof_probabilities.npy",
+    "sha256": "b737bfa30a13271fd7ead73c6ed1ce6a96f4ab4f47473cb828599541abe2a7e4",
+    "bytes": 78884,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/completion.json",
+    "sha256": "8fbb1e4327f7dd83783a919d0d746d9c45361e98cc984ff873358b8f9edbd67c",
+    "bytes": 251,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/costs.json",
+    "sha256": "177bc1dbd2bd6aecacd9069381d01a9c42550b991db4acc2639c745f0c1b3e60",
+    "bytes": 199250,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/evaluation/restoration_and_ablation_checks.json",
+    "sha256": "593fb1f49aaaefecb20dc09aa64c436a8b8a3b634897033f5ba6e25fca07fb6d",
+    "bytes": 6337,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/smoke/fold0/history.json",
+    "sha256": "c8d00021868d312ca5a5bfa8bf71f890acb5e546a5896d912f89234a4ca7c4a7",
+    "bytes": 454,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/smoke/fold0/sample_indices.npz",
+    "sha256": "120e6f02d326e6affb594dc0fbf0519719c16261e0f1eabd32542ce06bc6652f",
+    "bytes": 11017,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/smoke/fold0/status.json",
+    "sha256": "b969f4d51145ca828df803630512a5a42604e161798316ff03c798e47e8b865e",
+    "bytes": 794,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/smoke/fold0/validation_probabilities.npy",
+    "sha256": "1dcc2ab7ac6d41c27b4fc36e797c8b6bef237933e2b28cac1a4728b5d90888f4",
+    "bytes": 896,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "results/smoke/fold0/weights.npz",
+    "sha256": "752262e9beeb3c9f3de0c9323d46a71fc6db471b51fe8fe192caabd986c67bab",
+    "bytes": 3262750,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/accepted_statistics.py",
+    "sha256": "1e26da133b9631c7b607ebac4c05f3b2318d3116da5b8dc8a0376a16c039fad4",
+    "bytes": 11109,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "src/analyze.py",
+    "sha256": "7930175c792ed3b7f9159695b731431e1b1da7a43870752c2a9422363cf3e276",
+    "bytes": 6238,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/cnn_reference.py",
+    "sha256": "46ad75bd2498a0aa27681e19eeab852d08985be269259c3fe4ff4db4b385b002",
+    "bytes": 3876,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "src/common.py",
+    "sha256": "61850eb47150dd2d91e399f008991ae5a2e79e8aa124bbb2adfec979e91fc2a1",
+    "bytes": 1857,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/evaluate.py",
+    "sha256": "b82f44e8e17b1fdc1204cfb494ee092882200597144c8b27f707c4a1530a4c51",
+    "bytes": 6505,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/figure_qa.py",
+    "sha256": "db68dae03c22996db9c33d8ab261f4c8387630285154e75e338d5fa8cb6fc272",
+    "bytes": 1537,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/figures.py",
+    "sha256": "8eabd9a71f7983262ca1f30a33c6120a49209e42b323acdbd68ad4f51c70a0a6",
+    "bytes": 13096,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/hardware_sensitivity.py",
+    "sha256": "7ff2558f4766786f4041ae14b8c0777c33050210f57c501a0d1bc52037a5b298",
+    "bytes": 2293,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/hybrid.py",
+    "sha256": "54d10ad29b601eceb5fc86e2ec4221b2700d520c057cba2b0bf1c83ae2bc99a5",
+    "bytes": 3433,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/independent_qc.py",
+    "sha256": "a4f8cd9a802393894f1865b43749f08ed74c708cafb8e3a82f94eb15a10d484e",
+    "bytes": 6490,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/original_archs.py",
+    "sha256": "50077bf59cb81a63dbf6a7b6f9d2273908027da49b464210db2959dd163fc7d5",
+    "bytes": 2905,
+    "origin": "preserved Pass2 inputs/control or accepted code"
+  },
+  {
+    "path": "src/package.py",
+    "sha256": "fb0bb532e08adfbb4184b709e9e3225cd3e6b1e34a4561c5af260a5cc7cc83c7",
+    "bytes": 5410,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/preflight.py",
+    "sha256": "daba27adcba92a004125dee92050a3fb8074b14305ea06220e6b78897cabbf1d",
+    "bytes": 2483,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/prepare_matched_single_runtime.py",
+    "sha256": "715fa527f62d4ca0cf114f487222c20c56e623c777ecd71a54ff2ff8e0305ec9",
+    "bytes": 740,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/prepare_reproduction.py",
+    "sha256": "cfe390ee38e900ba30d7ecabd1480070f891a325d9e55def9b992dd474390ebe",
+    "bytes": 1034,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/run_experiment.py",
+    "sha256": "6bca47f6411bbb2f20028164f325b56623a187212ad9a754ed550ffe2b1949ae",
+    "bytes": 1593,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/second_hardware_sensitivity.py",
+    "sha256": "cd446f18281ed7e5e3f4375398ffb92a88e0b3eac99dc4dd29f429d8ece5281c",
+    "bytes": 1152,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/train.py",
+    "sha256": "3e443a4abbc7e9899714a215e382486905b968994ed1bfdd974273bc3f420242",
+    "bytes": 3779,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/verify_manifest.py",
+    "sha256": "218390828b6f1921918191e873b9dab78e35593f4a38d55f275b348d3043c163",
+    "bytes": 404,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "src/write_reports.py",
+    "sha256": "7317058532f76d3b5a04605dbb21afffc286a2802a9e730a2c2c084df077e7f1",
+    "bytes": 20706,
+    "origin": "new Pass5 artifact or copied provenance"
+  },
+  {
+    "path": "tests/test_hybrid.py",
+    "sha256": "e5574ce7b080a5005ce8422e022dd7e1a9c9066c6ab7f6ec4016d77816dd0875",
+    "bytes": 3341,
+    "origin": "new Pass5 artifact or copied provenance"
+  }
+]

@@ -1,0 +1,443 @@
+{
+  "H1_minus_C": {
+    "control": "C",
+    "candidate": "H1",
+    "mean_fold_macro_f1_difference": 0.013631095863211007,
+    "pooled_accuracy_difference": 0.013408502209355522,
+    "pooled_recall_difference": [
+      0.03441589917595733,
+      -0.016538461538461502,
+      0.03157894736842104
+    ],
+    "fold_macro_f1_differences": [
+      0.01147150658699747,
+      0.006707198272241421,
+      0.026250073031676813,
+      0.008906132828571,
+      0.014820568596568329
+    ],
+    "favorable_folds": 5,
+    "unfavorable_folds": 0,
+    "conditional_uncertainty": {
+      "replicates": 4000,
+      "seed": 20261020,
+      "n_components": 5568,
+      "resampling": "paired whole recorded components within saved fold; conditional on fitted predictions",
+      "limitations": "Does not include retraining, group construction or unknown-writer uncertainty",
+      "mean_fold_accuracy_difference_ci95": [
+        0.008268567846565029,
+        0.01930953535140676
+      ],
+      "mean_fold_macro_f1_difference_ci95": [
+        0.008584638028153218,
+        0.019715508629830698
+      ],
+      "mean_fold_balanced_recall_difference_ci95": [
+        0.011383209402001151,
+        0.022531337897909332
+      ],
+      "pooled_image_weighted_accuracy_difference_ci95": [
+        0.008088368557546752,
+        0.018981205607785316
+      ],
+      "pooled_image_weighted_macro_f1_difference_ci95": [
+        0.008282170063984596,
+        0.01932753231902438
+      ],
+      "pooled_image_weighted_balanced_recall_difference_ci95": [
+        0.011079876616101622,
+        0.02217251098598991
+      ],
+      "pooled_equal_component_weighted_accuracy_difference_ci95": [
+        0.009041742819613346,
+        0.020222734163708775
+      ],
+      "pooled_equal_component_weighted_macro_f1_difference_ci95": [
+        0.009478902857493856,
+        0.02068782437165267
+      ],
+      "pooled_equal_component_weighted_balanced_recall_difference_ci95": [
+        0.012360320656545683,
+        0.023737265228832297
+      ]
+    }
+  },
+  "H1_minus_A1": {
+    "control": "A1",
+    "candidate": "H1",
+    "mean_fold_macro_f1_difference": 0.0007426601104390418,
+    "pooled_accuracy_difference": 0.0007618467164406395,
+    "pooled_recall_difference": [
+      0.0,
+      -0.0026923076923076605,
+      0.0063157894736841635
+    ],
+    "fold_macro_f1_differences": [
+      0.0009750726348626282,
+      0.007107887639919319,
+      -0.006892752783650202,
+      -0.006873647929724447,
+      0.00939674099078791
+    ],
+    "favorable_folds": 3,
+    "unfavorable_folds": 2,
+    "conditional_uncertainty": {
+      "replicates": 4000,
+      "seed": 20261020,
+      "n_components": 5568,
+      "resampling": "paired whole recorded components within saved fold; conditional on fitted predictions",
+      "limitations": "Does not include retraining, group construction or unknown-writer uncertainty",
+      "mean_fold_accuracy_difference_ci95": [
+        -0.0039220228459144295,
+        0.004646897512899054
+      ],
+      "mean_fold_macro_f1_difference_ci95": [
+        -0.003927615247996491,
+        0.004747813978243252
+      ],
+      "mean_fold_balanced_recall_difference_ci95": [
+        -0.0030390373917936427,
+        0.005158453695137406
+      ],
+      "pooled_image_weighted_accuracy_difference_ci95": [
+        -0.0036185104110704525,
+        0.004748936559685807
+      ],
+      "pooled_image_weighted_macro_f1_difference_ci95": [
+        -0.003590393253119048,
+        0.004846386553715854
+      ],
+      "pooled_image_weighted_balanced_recall_difference_ci95": [
+        -0.003130300130240007,
+        0.005253021713452189
+      ],
+      "pooled_equal_component_weighted_accuracy_difference_ci95": [
+        -0.004587833840432781,
+        0.004210171568627458
+      ],
+      "pooled_equal_component_weighted_macro_f1_difference_ci95": [
+        -0.004536285786070282,
+        0.0042342371926494555
+      ],
+      "pooled_equal_component_weighted_balanced_recall_difference_ci95": [
+        -0.004043982835351306,
+        0.0048584072814412795
+      ]
+    }
+  },
+  "H1_minus_attention_off": {
+    "control": "H1_attention_off",
+    "candidate": "H1",
+    "mean_fold_macro_f1_difference": 0.039322288165382614,
+    "pooled_accuracy_difference": 0.04007313728477835,
+    "pooled_recall_difference": [
+      0.002423654871546277,
+      0.08461538461538465,
+      0.020000000000000018
+    ],
+    "fold_macro_f1_differences": [
+      0.011758229965346478,
+      0.010225639285346255,
+      0.15428150068925162,
+      0.013569228715678339,
+      0.006776842171290376
+    ],
+    "favorable_folds": 5,
+    "unfavorable_folds": 0,
+    "conditional_uncertainty": {
+      "replicates": 4000,
+      "seed": 20261020,
+      "n_components": 5568,
+      "resampling": "paired whole recorded components within saved fold; conditional on fitted predictions",
+      "limitations": "Does not include retraining, group construction or unknown-writer uncertainty",
+      "mean_fold_accuracy_difference_ci95": [
+        0.034259042080709845,
+        0.046782263391203276
+      ],
+      "mean_fold_macro_f1_difference_ci95": [
+        0.033664256216987036,
+        0.04614494514760386
+      ],
+      "mean_fold_balanced_recall_difference_ci95": [
+        0.030241213524247308,
+        0.04232149677606114
+      ],
+      "pooled_image_weighted_accuracy_difference_ci95": [
+        0.03216541181521361,
+        0.04788997492028927
+      ],
+      "pooled_image_weighted_macro_f1_difference_ci95": [
+        0.031149309665550413,
+        0.04695264813716845
+      ],
+      "pooled_image_weighted_balanced_recall_difference_ci95": [
+        0.02858629862906508,
+        0.04289990183565364
+      ],
+      "pooled_equal_component_weighted_accuracy_difference_ci95": [
+        0.03727853723206239,
+        0.050548864157731924
+      ],
+      "pooled_equal_component_weighted_macro_f1_difference_ci95": [
+        0.03677342181777961,
+        0.049931410057702054
+      ],
+      "pooled_equal_component_weighted_balanced_recall_difference_ci95": [
+        0.03250363739564212,
+        0.04504370631811985
+      ]
+    }
+  },
+  "A1_minus_C": {
+    "control": "C",
+    "candidate": "A1",
+    "mean_fold_macro_f1_difference": 0.012888435752771965,
+    "pooled_accuracy_difference": 0.012646655492914882,
+    "pooled_recall_difference": [
+      0.03441589917595733,
+      -0.013846153846153841,
+      0.025263157894736876
+    ],
+    "fold_macro_f1_differences": [
+      0.010496433952134843,
+      -0.00040068936767789776,
+      0.033142825815327015,
+      0.015779780758295447,
+      0.005423827605780418
+    ],
+    "favorable_folds": 4,
+    "unfavorable_folds": 1,
+    "conditional_uncertainty": {
+      "replicates": 4000,
+      "seed": 20261020,
+      "n_components": 5568,
+      "resampling": "paired whole recorded components within saved fold; conditional on fitted predictions",
+      "limitations": "Does not include retraining, group construction or unknown-writer uncertainty",
+      "mean_fold_accuracy_difference_ci95": [
+        0.007172539346056913,
+        0.019780296044033564
+      ],
+      "mean_fold_macro_f1_difference_ci95": [
+        0.007388589446956572,
+        0.020167851652503878
+      ],
+      "mean_fold_balanced_recall_difference_ci95": [
+        0.010057408683932475,
+        0.021982044342532595
+      ],
+      "pooled_image_weighted_accuracy_difference_ci95": [
+        0.006542299087199954,
+        0.0191942459397356
+      ],
+      "pooled_image_weighted_macro_f1_difference_ci95": [
+        0.006661985461969435,
+        0.019408382785419995
+      ],
+      "pooled_image_weighted_balanced_recall_difference_ci95": [
+        0.009037682143771694,
+        0.021888488512937444
+      ],
+      "pooled_equal_component_weighted_accuracy_difference_ci95": [
+        0.009287627479152466,
+        0.020610383476307073
+      ],
+      "pooled_equal_component_weighted_macro_f1_difference_ci95": [
+        0.009561052276253723,
+        0.021033554309620922
+      ],
+      "pooled_equal_component_weighted_balanced_recall_difference_ci95": [
+        0.011877330425783683,
+        0.023509353274022347
+      ]
+    }
+  },
+  "H1_matched_minus_A1_matched": {
+    "control": "A1_matched",
+    "candidate": "H1_matched",
+    "mean_fold_macro_f1_difference": 0.0005144995361300974,
+    "pooled_accuracy_difference": 0.0004571080298644281,
+    "pooled_recall_difference": [
+      -0.0004847309743092332,
+      -0.002307692307692344,
+      0.0052631578947368585
+    ],
+    "fold_macro_f1_differences": [
+      0.0009750726348626282,
+      0.005812922236847817,
+      -0.008256418829113543,
+      -0.005355819352734326,
+      0.00939674099078791
+    ],
+    "favorable_folds": 3,
+    "unfavorable_folds": 2,
+    "conditional_uncertainty": {
+      "replicates": 4000,
+      "seed": 20261020,
+      "n_components": 5568,
+      "resampling": "paired whole recorded components within saved fold; conditional on fitted predictions",
+      "limitations": "Does not include retraining, group construction or unknown-writer uncertainty",
+      "mean_fold_accuracy_difference_ci95": [
+        -0.00420250588229807,
+        0.004356624666014901
+      ],
+      "mean_fold_macro_f1_difference_ci95": [
+        -0.004090429184083872,
+        0.004477428329149352
+      ],
+      "mean_fold_balanced_recall_difference_ci95": [
+        -0.0034413242753614836,
+        0.00468444219057939
+      ],
+      "pooled_image_weighted_accuracy_difference_ci95": [
+        -0.00391782374066183,
+        0.004547399278816017
+      ],
+      "pooled_image_weighted_macro_f1_difference_ci95": [
+        -0.0038121453410647817,
+        0.004609205782173601
+      ],
+      "pooled_image_weighted_balanced_recall_difference_ci95": [
+        -0.0034916736818701444,
+        0.004859797983024373
+      ],
+      "pooled_equal_component_weighted_accuracy_difference_ci95": [
+        -0.005615523139931214,
+        0.003384991882888311
+      ],
+      "pooled_equal_component_weighted_macro_f1_difference_ci95": [
+        -0.005462102509097458,
+        0.003467694504287808
+      ],
+      "pooled_equal_component_weighted_balanced_recall_difference_ci95": [
+        -0.005054719979649916,
+        0.003804130881445137
+      ]
+    }
+  },
+  "H1_matched_minus_H1": {
+    "control": "H1",
+    "candidate": "H1_matched",
+    "mean_fold_macro_f1_difference": -0.0005317262897069685,
+    "pooled_accuracy_difference": -0.0006094773731525338,
+    "pooled_recall_difference": [
+      -0.0009694619486184664,
+      0.00038461538461531664,
+      -0.0015789473684210131
+    ],
+    "fold_macro_f1_differences": [
+      0.0,
+      -0.0012949654030715019,
+      -0.001363666045463341,
+      0.0,
+      0.0
+    ],
+    "favorable_folds": 0,
+    "unfavorable_folds": 2,
+    "conditional_uncertainty": {
+      "replicates": 4000,
+      "seed": 20261020,
+      "n_components": 5568,
+      "resampling": "paired whole recorded components within saved fold; conditional on fitted predictions",
+      "limitations": "Does not include retraining, group construction or unknown-writer uncertainty",
+      "mean_fold_accuracy_difference_ci95": [
+        -0.0024312734108328637,
+        0.0012041294245416132
+      ],
+      "mean_fold_macro_f1_difference_ci95": [
+        -0.002321790976506657,
+        0.0012697276576022723
+      ],
+      "mean_fold_balanced_recall_difference_ci95": [
+        -0.0025100485770097047,
+        0.0010544730434134245
+      ],
+      "pooled_image_weighted_accuracy_difference_ci95": [
+        -0.0024235214907159714,
+        0.0011497182756639139
+      ],
+      "pooled_image_weighted_macro_f1_difference_ci95": [
+        -0.0023241469375153505,
+        0.0012595915688332127
+      ],
+      "pooled_image_weighted_balanced_recall_difference_ci95": [
+        -0.0024593449333141335,
+        0.0010166133300690673
+      ],
+      "pooled_equal_component_weighted_accuracy_difference_ci95": [
+        -0.003142959770114917,
+        0.0008081896551723755
+      ],
+      "pooled_equal_component_weighted_macro_f1_difference_ci95": [
+        -0.003061297996008791,
+        0.0008782670306264456
+      ],
+      "pooled_equal_component_weighted_balanced_recall_difference_ci95": [
+        -0.0031905952523969714,
+        0.0006320249086598067
+      ]
+    }
+  },
+  "H1_matched_minus_C": {
+    "control": "C",
+    "candidate": "H1_matched",
+    "mean_fold_macro_f1_difference": 0.013099369573504039,
+    "pooled_accuracy_difference": 0.012799024836202988,
+    "pooled_recall_difference": [
+      0.033446437227338865,
+      -0.016153846153846185,
+      0.030000000000000027
+    ],
+    "fold_macro_f1_differences": [
+      0.01147150658699747,
+      0.0054122328691699195,
+      0.024886406986213472,
+      0.008906132828571,
+      0.014820568596568329
+    ],
+    "favorable_folds": 5,
+    "unfavorable_folds": 0,
+    "conditional_uncertainty": {
+      "replicates": 4000,
+      "seed": 20261020,
+      "n_components": 5568,
+      "resampling": "paired whole recorded components within saved fold; conditional on fitted predictions",
+      "limitations": "Does not include retraining, group construction or unknown-writer uncertainty",
+      "mean_fold_accuracy_difference_ci95": [
+        0.007620434050308771,
+        0.01877313340638038
+      ],
+      "mean_fold_macro_f1_difference_ci95": [
+        0.007980589802723051,
+        0.019178272906680813
+      ],
+      "mean_fold_balanced_recall_difference_ci95": [
+        0.010625835305252476,
+        0.02188187378260294
+      ],
+      "pooled_image_weighted_accuracy_difference_ci95": [
+        0.007459441670394929,
+        0.018497489558433305
+      ],
+      "pooled_image_weighted_macro_f1_difference_ci95": [
+        0.0077326319465190006,
+        0.01888563353964586
+      ],
+      "pooled_image_weighted_balanced_recall_difference_ci95": [
+        0.010377159120197437,
+        0.021628853680121705
+      ],
+      "pooled_equal_component_weighted_accuracy_difference_ci95": [
+        0.007972358241069441,
+        0.01926177333361511
+      ],
+      "pooled_equal_component_weighted_macro_f1_difference_ci95": [
+        0.008464334128924292,
+        0.019708219502485164
+      ],
+      "pooled_equal_component_weighted_balanced_recall_difference_ci95": [
+        0.011191645302558608,
+        0.02240466369948922
+      ]
+    }
+  }
+}

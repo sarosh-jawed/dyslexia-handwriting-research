@@ -1,0 +1,40 @@
+{
+  "estimand": "mean of five replicate means of five paired fold macro-F1 H1-A1 differences",
+  "replicate_base_seeds": [
+    1042,
+    2042,
+    3042,
+    4042,
+    5042
+  ],
+  "replicate_mean_differences": [
+    -0.004820590496910726,
+    -0.0008236647681614917,
+    -0.0037465646439479583,
+    -0.004507821877152707,
+    -0.0007508953414525399
+  ],
+  "mean_difference": -0.0029299074255250846,
+  "seed_sd": 0.0019947291357295823,
+  "seed_standard_error": 0.00089206998883815,
+  "approximate_seed_t_ci95": [
+    -0.005406690779528617,
+    -0.00045312407152155263
+  ],
+  "seed_bootstrap_sensitivity_ci95": [
+    -0.004480677878414965,
+    -0.0013791369726352041
+  ],
+  "component_conditional_ci95": [
+    -0.005522004875544334,
+    -0.0006192826932513973
+  ],
+  "positive_replicates": 0,
+  "negative_replicates": 5,
+  "zero_replicates": 0,
+  "positive_fold_seed_pairs": 10,
+  "negative_fold_seed_pairs": 15,
+  "unique_images": 6563,
+  "paired_model_fits": 50,
+  "conditional_interpretation": "Seed t interval assumes approximate independent RNG streams conditional on fixed data/folds/frozenCNN. Component interval conditions on all fitted predictions and recorded groups. Neither is a population or writer-independent CI; no combined unconditional interval."
+}

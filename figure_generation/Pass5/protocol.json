@@ -1,0 +1,81 @@
+{
+  "version": "H1_v1",
+  "study_n": 6563,
+  "class_order": [
+    "Corrected",
+    "Normal",
+    "Reversal"
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "primary": "unweighted mean five-fold macro-F1 difference H1 minus C",
+  "secondary": [
+    "pooled accuracy",
+    "class recalls with maximum 0.02 absolute decline"
+  ],
+  "arms": {
+    "C": "saved translated CNN; frozen",
+    "H1": "frozen CNN plus gated attention correction",
+    "A1": "same initialized correction branch with attention update multiplied by zero throughout fitting",
+    "H1_gate_off": "same trained H1 with whole correction disabled",
+    "H1_attention_off": "same trained H1 with attention update disabled at inference"
+  },
+  "architecture": {
+    "tokens": 64,
+    "feature_map": "third CNN pool 8x8x128",
+    "projection_dim": 64,
+    "attention_layers": 1,
+    "heads": 4,
+    "key_dim": 16,
+    "FFN_dim": 128,
+    "token_dropout": 0.1,
+    "spatial_readout": "2x2 local average pool to 4x4x64, flatten, Dense64 GELU",
+    "head_dropout": 0.2,
+    "head_l2": 0.0001,
+    "gate": "sigmoid scalar, initial 0.1",
+    "CNN_path": "frozen complete 4-block CNN, original Flatten and classifier retained",
+    "fusion": "CNN logits plus gate times correction logits"
+  },
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "clipnorm": 1.0,
+  "max_epochs": 40,
+  "batch_size": 64,
+  "early_stopping": {
+    "monitor": "val_loss",
+    "patience": 6,
+    "start_from_epoch": 5,
+    "restore_best_weights": true
+  },
+  "augmentation": "same training-only crop-free integer shifts up to 2 pixels; frozen CNN evaluated in inference mode",
+  "inner_validation": "exact saved first StratifiedGroupKFold(7,shuffle=True,random_state=42) split",
+  "compute_budget_wall_seconds": 7200,
+  "max_seconds_per_fit": 600,
+  "smoke": "fold0 fit first256, inner-validation first64, two epochs",
+  "selection": "single prespecified H1 retained if finite training/validation, nonzero attention gradient and frozen-CNN checks pass; no architecture or hyperparameter search",
+  "outer_test_policy": "no new candidate outer inference until all selected five-fold fits complete; analysis only after all predictions saved",
+  "ablation_budget": "H1 five folds first; A1 five folds if within 7200 seconds; no H0, H2 or additional seeds in this bounded pass",
+  "attention_evidence": "report both H1 minus trained A1 and within-H1 attention-off; gate-off alone does not isolate self-attention",
+  "bootstrap": {
+    "replicates": 4000,
+    "seed": 20261020,
+    "unit": "whole recorded group stratified by fold",
+    "paired": true,
+    "conditional_on_fitted_models": true,
+    "sensitivity": "pooled equal component weighting"
+  },
+  "interpretation": "exploratory fixed reused folds; additional branch training cost included; no clinical or writer-independent claim",
+  "latency": "same CPU, tf.function, 10 warmups and 50 timed calls, batch1 and batch64, three repeated blocks; model-only inputs preprocessed; median and p95"
+}

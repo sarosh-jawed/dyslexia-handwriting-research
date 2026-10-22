@@ -1,0 +1,104 @@
+{
+  "version": "Pass6_locked_attention_replication_v1",
+  "controlling_brief": {
+    "name": "Dyslexia_Pass6_FINAL_Recovery_Audit_Replication_Advisor_Handoff_2026-10-22.md",
+    "sha256": "be420d872a81d196f2b9c6d691c49a552eb7febd73bd52441785a1ace94937b4"
+  },
+  "study_n": 6563,
+  "class_order": [
+    "Corrected",
+    "Normal",
+    "Reversal"
+  ],
+  "class_support": [
+    2063,
+    2600,
+    1900
+  ],
+  "groups": 5568,
+  "fold_test_counts": [
+    1313,
+    1312,
+    1312,
+    1312,
+    1314
+  ],
+  "replicate_base_seeds": [
+    1042,
+    2042,
+    3042,
+    4042,
+    5042
+  ],
+  "seed_rule": "base_seed + saved fold index",
+  "expected_unique_pairs": 25,
+  "expected_new_fits": 50,
+  "arms": [
+    "H1",
+    "A1"
+  ],
+  "pair_order": "base seed ascending, fold ascending; H1 then A1 within each pair",
+  "source_basis": "byte-authenticated original Pass5 sources; only seed argument and deterministic offsets parameterized in hybrid.py",
+  "frozen_CNN": "exact corresponding saved translated CNN per fold, all weights and BatchNorm state frozen throughout",
+  "architecture": {
+    "tokens": 64,
+    "feature_map": "third CNN pool 8x8x128",
+    "projection_dim": 64,
+    "attention_layers": 1,
+    "heads": 4,
+    "key_dim": 16,
+    "FFN_dim": 128,
+    "token_dropout": 0.1,
+    "spatial_readout": "2x2 local average pool to 4x4x64, flatten, Dense64 GELU",
+    "head_dropout": 0.2,
+    "head_l2": 0.0001,
+    "gate": "sigmoid scalar, initial 0.1",
+    "CNN_path": "frozen complete 4-block CNN, original Flatten and classifier retained",
+    "fusion": "CNN logits plus gate times correction logits"
+  },
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "clipnorm": 1.0,
+  "batch_size": 64,
+  "max_epochs": 40,
+  "early_stopping": {
+    "monitor": "val_loss",
+    "patience": 6,
+    "start_from_epoch": 5,
+    "restore_best_weights": true
+  },
+  "augmentation": "same crop-free training-only integer shifts <=2; seed 10000+actual_seed; dropout stream offsets 20000+seed and 30000+seed",
+  "shuffle": "Keras fit default shuffle=True, global seed reset for each matched arm",
+  "preprocessing": "exact Pass2 normalized 28x28 array -> OpenCV INTER_LINEAR64x64 float32 /255",
+  "memberships": "exact original saved fit/inner_validation/test indices; no data changes",
+  "smoke": "base1042 fold0; both arms, first256 fit and first64 inner-validation, 2 epochs; discard weights for all full fits",
+  "gradient_check": "before each fit on separate disposable same-seed clone using first16 fit rows; training=True; H1 attention norm>0 A1 norm==0; finite all branch gradients; optimizer step leaves frozenCNN andBN byte-identical; rebuild for full fit",
+  "checkpoint": "after every completed pair: separately restored ordered trainable branch NPZ plus authenticated frozenCNN; probabilities/indices/histories/source/manifest in <=8MiB pair ZIP, byte/CRC checks and persistent save",
+  "outer_test_policy": "generate each fold prediction only after its two fits complete and after protocol/source lock; save no aggregate test metrics until all25 pairs complete or documented compute stop; no test-driven choices",
+  "primary_estimand": "mean over five predeclared seed replicates of each replicate mean over five paired outer-fold H1-A1 macro-F1 differences",
+  "secondary": [
+    "mean/pooled accuracy",
+    "three class recalls precision F1 support",
+    "prediction discordance",
+    "fold and seed variability",
+    "frozen CNN and original Pass5 comparisons kept separate",
+    "full/incremental training costs",
+    "stored and active parameter counts",
+    "weight sizes",
+    "same-hardware warmed inference"
+  ],
+  "uncertainty": {
+    "seed_mean_interval": "Student t 95% CI of 5 replicate-level mean differences, df4; approximate conditional training-RNG uncertainty on fixed study/folds/CNN; seed replicates treated independent RNG draws conditional on same data, not independent subjects",
+    "seed_bootstrap_sensitivity": "4000 resamples of five whole replicate means with replacement, RandomState(20261022); small-five-replicate empirical sensitivity only",
+    "recorded_component_interval": "accepted 4000 paired whole-group resamples within saved fold, RandomState(20261020), identical group multiplicities applied to all five replicate models; average model-specific fold metric differences across five folds and five replicas; conditions on all50 fitted models, observed groups and folds",
+    "equal_component_sensitivity": "same component draws, pooled equal total weight per recorded group; average H1-A1 pooled metric difference over five replicas",
+    "no_independence_claim": "Do not treat 25 fold values or32815 repeated predictions as independent data sets. No unpaired row bootstrap. Intervals do not measure unknown-writer/population/generalization uncertainty."
+  },
+  "decision": "Report primary mean, all signs and variation; attention-specific superiority not established if uncertainty spans zero or effects inconsistent; no model or seed selection, no new architecture pass",
+  "latency": "after fitting stops, exclusive same-current-hardware C/H1/A1, all5folds first predeclared replicate1042; tf.function,10warmups,3blocks of50calls, batch1 and64; median/p95 and raw timings; representative common architecture, not best seed",
+  "max_seconds_per_fit": 600,
+  "controller_budget_wall_seconds": 14400,
+  "paid_compute": false,
+  "new_CNN_fits": false,
+  "historical_results": "original Pass5 and CNN retained separately, never counted as an extra replicate"
+}

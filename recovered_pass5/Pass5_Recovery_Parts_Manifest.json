@@ -1,0 +1,83 @@
+{
+  "recovery": "All 302 original payload entries plus original manifests recovered byte-identically from final_stage. Repacked archive; original ZIP absent/truncated.",
+  "original_reported_zip_bytes": 93259885,
+  "original_reported_zip_sha256": "5ef8c3190ccad382aa99249512bdc450d8b06722e8fe7f499a4e4284f495e186",
+  "repacked_name": "Pass5_Recovered_Verified.zip",
+  "repacked_bytes": 94039942,
+  "repacked_sha256": "56d2dffb9b2b4ce2977129888cba3efa3b7c1fc96c68dfb4e5eaf79771e35748",
+  "CRC_and_all_payload_readbacks": "passed",
+  "parts": [
+    {
+      "name": "Pass5_Recovered_Verified.zip.part001",
+      "index": 1,
+      "bytes": 8388608,
+      "sha256": "9959c3b31ef4fd1f4eee1c90dcd1d4443e53597834bc6589ebdafe0cf6ed08f9"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part002",
+      "index": 2,
+      "bytes": 8388608,
+      "sha256": "0b70033a40549d5101480571bbf08b4b9161ea7c00733556de679b555409d5fa"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part003",
+      "index": 3,
+      "bytes": 8388608,
+      "sha256": "ec128b9d782a45db7e73229e86f95635de7dafeae8c5a171ccebe3b7e7d8818c"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part004",
+      "index": 4,
+      "bytes": 8388608,
+      "sha256": "8b03b16136fffe874d753544e7567031bab741a02b0717f4942861160b8a498d"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part005",
+      "index": 5,
+      "bytes": 8388608,
+      "sha256": "3fb1df980a5788bd0a452bb334cd0e7aee0f7024cf150aeff5a047256120138b"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part006",
+      "index": 6,
+      "bytes": 8388608,
+      "sha256": "ac00e24ba970847901b15a0259c090b053e73de1b12223528659004443be0684"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part007",
+      "index": 7,
+      "bytes": 8388608,
+      "sha256": "e28158ccb5731ca17583422a5e23a86f110b40eff7e6aa39e57e8dab4dd13b8a"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part008",
+      "index": 8,
+      "bytes": 8388608,
+      "sha256": "3b7eb21a9469f7c451a1fe50b577a9f39828bef75613d668b44c98bc755c1619"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part009",
+      "index": 9,
+      "bytes": 8388608,
+      "sha256": "8a544a565a37b597880d417ff476fb6a20c08b7b7996090bb85884f55cf9d001"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part010",
+      "index": 10,
+      "bytes": 8388608,
+      "sha256": "34f419a148b55ae1e21d5c1a247463ddd1070798e645f2917084cb2c18321ccb"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part011",
+      "index": 11,
+      "bytes": 8388608,
+      "sha256": "3c4b27f1fd3feeac8753261c267c86ace797fb1e5edb2b248b3b9aaf272ec393"
+    },
+    {
+      "name": "Pass5_Recovered_Verified.zip.part012",
+      "index": 12,
+      "bytes": 1765254,
+      "sha256": "e7ea5a32b8bc4ea6d61e3fb505eb11408beb282b6ba2468b8287ac7e9f2e6f3a"
+    }
+  ]
+}

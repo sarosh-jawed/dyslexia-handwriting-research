@@ -1,0 +1,6477 @@
+{
+  "status": "passed",
+  "n_checks": 1516,
+  "checks": [
+    {
+      "check": "302 original payload hashes preserved",
+      "passed": true
+    },
+    {
+      "check": "training source lock unchanged",
+      "passed": true
+    },
+    {
+      "check": "protocol unchanged",
+      "passed": true
+    },
+    {
+      "check": "fixed files unchanged",
+      "passed": true
+    },
+    {
+      "check": "fixed class counts",
+      "passed": true
+    },
+    {
+      "check": "label alignment",
+      "passed": true
+    },
+    {
+      "check": "recorded group count",
+      "passed": true
+    },
+    {
+      "check": "1042/0 pair complete",
+      "passed": true
+    },
+    {
+      "check": "1042/0 locked seed",
+      "passed": true
+    },
+    {
+      "check": "1042/0 same runtime",
+      "passed": true
+    },
+    {
+      "check": "1042/0 matched common init",
+      "passed": true
+    },
+    {
+      "check": "1042/0 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "1042/0 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "1042/0 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/0 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/0 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/0 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/0 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/0/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/0 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/0/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/0 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "1042/0 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/0 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "1042/0 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "1042/0 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "1042/1 pair complete",
+      "passed": true
+    },
+    {
+      "check": "1042/1 locked seed",
+      "passed": true
+    },
+    {
+      "check": "1042/1 same runtime",
+      "passed": true
+    },
+    {
+      "check": "1042/1 matched common init",
+      "passed": true
+    },
+    {
+      "check": "1042/1 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "1042/1 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "1042/1 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/1 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/1 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/1 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/1 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/1/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/1 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/1/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/1 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "1042/1 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/1 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "1042/1 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "1042/1 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "1042/2 pair complete",
+      "passed": true
+    },
+    {
+      "check": "1042/2 locked seed",
+      "passed": true
+    },
+    {
+      "check": "1042/2 same runtime",
+      "passed": true
+    },
+    {
+      "check": "1042/2 matched common init",
+      "passed": true
+    },
+    {
+      "check": "1042/2 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "1042/2 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "1042/2 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/2 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/2 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/2 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/2 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/2/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/2 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/2/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/2 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "1042/2 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/2 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "1042/2 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "1042/2 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "1042/3 pair complete",
+      "passed": true
+    },
+    {
+      "check": "1042/3 locked seed",
+      "passed": true
+    },
+    {
+      "check": "1042/3 same runtime",
+      "passed": true
+    },
+    {
+      "check": "1042/3 matched common init",
+      "passed": true
+    },
+    {
+      "check": "1042/3 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "1042/3 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "1042/3 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/3 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/3 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/3 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/3 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/3/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/3 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/3/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/3 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "1042/3 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/3 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "1042/3 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "1042/3 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "1042/4 pair complete",
+      "passed": true
+    },
+    {
+      "check": "1042/4 locked seed",
+      "passed": true
+    },
+    {
+      "check": "1042/4 same runtime",
+      "passed": true
+    },
+    {
+      "check": "1042/4 matched common init",
+      "passed": true
+    },
+    {
+      "check": "1042/4 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "1042/4 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "1042/4 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/4 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/4 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "1042/4 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/4 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/4/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "1042/4 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "1042/4/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "1042/4 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "1042/4 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "1042/4 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "1042/4 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "1042/4 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "1042/H1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "1042/H1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "1042/H1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "1042/H1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/A1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "1042/A1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "1042/A1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "1042/A1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/0 pair complete",
+      "passed": true
+    },
+    {
+      "check": "2042/0 locked seed",
+      "passed": true
+    },
+    {
+      "check": "2042/0 same runtime",
+      "passed": true
+    },
+    {
+      "check": "2042/0 matched common init",
+      "passed": true
+    },
+    {
+      "check": "2042/0 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "2042/0 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "2042/0 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/0 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/0 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/0 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/0 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/0/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/0 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/0/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/0 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "2042/0 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/0 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "2042/0 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "2042/0 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "2042/1 pair complete",
+      "passed": true
+    },
+    {
+      "check": "2042/1 locked seed",
+      "passed": true
+    },
+    {
+      "check": "2042/1 same runtime",
+      "passed": true
+    },
+    {
+      "check": "2042/1 matched common init",
+      "passed": true
+    },
+    {
+      "check": "2042/1 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "2042/1 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "2042/1 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/1 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/1 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/1 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/1 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/1/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/1 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/1/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/1 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "2042/1 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/1 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "2042/1 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "2042/1 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "2042/2 pair complete",
+      "passed": true
+    },
+    {
+      "check": "2042/2 locked seed",
+      "passed": true
+    },
+    {
+      "check": "2042/2 same runtime",
+      "passed": true
+    },
+    {
+      "check": "2042/2 matched common init",
+      "passed": true
+    },
+    {
+      "check": "2042/2 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "2042/2 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "2042/2 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/2 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/2 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/2 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/2 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/2/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/2 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/2/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/2 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "2042/2 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/2 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "2042/2 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "2042/2 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "2042/3 pair complete",
+      "passed": true
+    },
+    {
+      "check": "2042/3 locked seed",
+      "passed": true
+    },
+    {
+      "check": "2042/3 same runtime",
+      "passed": true
+    },
+    {
+      "check": "2042/3 matched common init",
+      "passed": true
+    },
+    {
+      "check": "2042/3 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "2042/3 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "2042/3 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/3 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/3 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/3 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/3 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/3/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/3 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/3/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/3 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "2042/3 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/3 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "2042/3 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "2042/3 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "2042/4 pair complete",
+      "passed": true
+    },
+    {
+      "check": "2042/4 locked seed",
+      "passed": true
+    },
+    {
+      "check": "2042/4 same runtime",
+      "passed": true
+    },
+    {
+      "check": "2042/4 matched common init",
+      "passed": true
+    },
+    {
+      "check": "2042/4 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "2042/4 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "2042/4 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/4 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/4 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "2042/4 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/4 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/4/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "2042/4 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "2042/4/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "2042/4 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "2042/4 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "2042/4 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "2042/4 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "2042/4 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "2042/H1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "2042/H1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "2042/H1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "2042/H1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "2042/A1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "2042/A1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "2042/A1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "2042/A1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/0 pair complete",
+      "passed": true
+    },
+    {
+      "check": "3042/0 locked seed",
+      "passed": true
+    },
+    {
+      "check": "3042/0 same runtime",
+      "passed": true
+    },
+    {
+      "check": "3042/0 matched common init",
+      "passed": true
+    },
+    {
+      "check": "3042/0 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "3042/0 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "3042/0 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/0 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/0 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/0 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/0 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/0/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/0 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/0/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/0 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "3042/0 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/0 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "3042/0 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "3042/0 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "3042/1 pair complete",
+      "passed": true
+    },
+    {
+      "check": "3042/1 locked seed",
+      "passed": true
+    },
+    {
+      "check": "3042/1 same runtime",
+      "passed": true
+    },
+    {
+      "check": "3042/1 matched common init",
+      "passed": true
+    },
+    {
+      "check": "3042/1 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "3042/1 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "3042/1 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/1 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/1 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/1 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/1 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/1/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/1 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/1/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/1 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "3042/1 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/1 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "3042/1 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "3042/1 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "3042/2 pair complete",
+      "passed": true
+    },
+    {
+      "check": "3042/2 locked seed",
+      "passed": true
+    },
+    {
+      "check": "3042/2 same runtime",
+      "passed": true
+    },
+    {
+      "check": "3042/2 matched common init",
+      "passed": true
+    },
+    {
+      "check": "3042/2 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "3042/2 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "3042/2 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/2 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/2 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/2 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/2 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/2/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/2 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/2/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/2 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "3042/2 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/2 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "3042/2 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "3042/2 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "3042/3 pair complete",
+      "passed": true
+    },
+    {
+      "check": "3042/3 locked seed",
+      "passed": true
+    },
+    {
+      "check": "3042/3 same runtime",
+      "passed": true
+    },
+    {
+      "check": "3042/3 matched common init",
+      "passed": true
+    },
+    {
+      "check": "3042/3 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "3042/3 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "3042/3 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/3 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/3 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/3 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/3 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/3/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/3 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/3/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/3 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "3042/3 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/3 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "3042/3 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "3042/3 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "3042/4 pair complete",
+      "passed": true
+    },
+    {
+      "check": "3042/4 locked seed",
+      "passed": true
+    },
+    {
+      "check": "3042/4 same runtime",
+      "passed": true
+    },
+    {
+      "check": "3042/4 matched common init",
+      "passed": true
+    },
+    {
+      "check": "3042/4 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "3042/4 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "3042/4 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/4 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/4 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "3042/4 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/4 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/4/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "3042/4 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "3042/4/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "3042/4 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "3042/4 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "3042/4 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "3042/4 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "3042/4 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "3042/H1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "3042/H1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "3042/H1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "3042/H1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "3042/A1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "3042/A1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "3042/A1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "3042/A1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/0 pair complete",
+      "passed": true
+    },
+    {
+      "check": "4042/0 locked seed",
+      "passed": true
+    },
+    {
+      "check": "4042/0 same runtime",
+      "passed": true
+    },
+    {
+      "check": "4042/0 matched common init",
+      "passed": true
+    },
+    {
+      "check": "4042/0 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "4042/0 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "4042/0 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/0 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/0 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/0 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/0 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/0/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/0 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/0/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/0 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "4042/0 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/0 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "4042/0 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "4042/0 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "4042/1 pair complete",
+      "passed": true
+    },
+    {
+      "check": "4042/1 locked seed",
+      "passed": true
+    },
+    {
+      "check": "4042/1 same runtime",
+      "passed": true
+    },
+    {
+      "check": "4042/1 matched common init",
+      "passed": true
+    },
+    {
+      "check": "4042/1 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "4042/1 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "4042/1 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/1 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/1 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/1 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/1 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/1/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/1 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/1/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/1 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "4042/1 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/1 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "4042/1 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "4042/1 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "4042/2 pair complete",
+      "passed": true
+    },
+    {
+      "check": "4042/2 locked seed",
+      "passed": true
+    },
+    {
+      "check": "4042/2 same runtime",
+      "passed": true
+    },
+    {
+      "check": "4042/2 matched common init",
+      "passed": true
+    },
+    {
+      "check": "4042/2 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "4042/2 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "4042/2 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/2 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/2 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/2 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/2 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/2/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/2 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/2/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/2 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "4042/2 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/2 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "4042/2 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "4042/2 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "4042/3 pair complete",
+      "passed": true
+    },
+    {
+      "check": "4042/3 locked seed",
+      "passed": true
+    },
+    {
+      "check": "4042/3 same runtime",
+      "passed": true
+    },
+    {
+      "check": "4042/3 matched common init",
+      "passed": true
+    },
+    {
+      "check": "4042/3 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "4042/3 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "4042/3 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/3 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/3 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/3 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/3 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/3/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/3 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/3/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/3 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "4042/3 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/3 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "4042/3 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "4042/3 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "4042/4 pair complete",
+      "passed": true
+    },
+    {
+      "check": "4042/4 locked seed",
+      "passed": true
+    },
+    {
+      "check": "4042/4 same runtime",
+      "passed": true
+    },
+    {
+      "check": "4042/4 matched common init",
+      "passed": true
+    },
+    {
+      "check": "4042/4 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "4042/4 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "4042/4 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/4 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/4 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "4042/4 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/4 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/4/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "4042/4 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "4042/4/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "4042/4 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "4042/4 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "4042/4 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "4042/4 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "4042/4 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "4042/H1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "4042/H1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "4042/H1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "4042/H1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "4042/A1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "4042/A1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "4042/A1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "4042/A1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/0 pair complete",
+      "passed": true
+    },
+    {
+      "check": "5042/0 locked seed",
+      "passed": true
+    },
+    {
+      "check": "5042/0 same runtime",
+      "passed": true
+    },
+    {
+      "check": "5042/0 matched common init",
+      "passed": true
+    },
+    {
+      "check": "5042/0 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "5042/0 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "5042/0 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/0 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/0 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/0 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/0 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/0/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/0 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/0/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/0 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "5042/0 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/0 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "5042/0 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "5042/0 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "5042/1 pair complete",
+      "passed": true
+    },
+    {
+      "check": "5042/1 locked seed",
+      "passed": true
+    },
+    {
+      "check": "5042/1 same runtime",
+      "passed": true
+    },
+    {
+      "check": "5042/1 matched common init",
+      "passed": true
+    },
+    {
+      "check": "5042/1 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "5042/1 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "5042/1 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/1 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/1 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/1 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/1 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/1/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/1 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/1/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/1 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "5042/1 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/1 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "5042/1 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "5042/1 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "5042/2 pair complete",
+      "passed": true
+    },
+    {
+      "check": "5042/2 locked seed",
+      "passed": true
+    },
+    {
+      "check": "5042/2 same runtime",
+      "passed": true
+    },
+    {
+      "check": "5042/2 matched common init",
+      "passed": true
+    },
+    {
+      "check": "5042/2 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "5042/2 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "5042/2 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/2 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/2 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/2 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/2 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/2/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/2 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/2/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/2 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "5042/2 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/2 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "5042/2 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "5042/2 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "5042/3 pair complete",
+      "passed": true
+    },
+    {
+      "check": "5042/3 locked seed",
+      "passed": true
+    },
+    {
+      "check": "5042/3 same runtime",
+      "passed": true
+    },
+    {
+      "check": "5042/3 matched common init",
+      "passed": true
+    },
+    {
+      "check": "5042/3 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "5042/3 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "5042/3 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/3 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/3 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/3 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/3 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/3/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/3 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/3/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/3 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "5042/3 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/3 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "5042/3 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "5042/3 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "5042/4 pair complete",
+      "passed": true
+    },
+    {
+      "check": "5042/4 locked seed",
+      "passed": true
+    },
+    {
+      "check": "5042/4 same runtime",
+      "passed": true
+    },
+    {
+      "check": "5042/4 matched common init",
+      "passed": true
+    },
+    {
+      "check": "5042/4 exact original membership",
+      "passed": true
+    },
+    {
+      "check": "5042/4 saved outer indices",
+      "passed": true
+    },
+    {
+      "check": "5042/4 no fit-validation group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/4 no fit-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/4 no validation-test group overlap",
+      "passed": true
+    },
+    {
+      "check": "5042/4 independent initial full hash",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/4 independent gate-off CNN recovery",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/4/H1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 val-only epoch",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 locked fitting opportunities",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 freeze and gradient",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 checkpoint byte hash",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 frozen and BN bytes",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 actual restored attention change",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 attention change matches logged value",
+      "passed": true
+    },
+    {
+      "check": "5042/4 disabled LN1 unchanged",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 valid arrays",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 stored argmax",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 fresh probability restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 fresh classification restoration",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 no fit-time outer predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 macroF1",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 all recalls",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 all precision",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 all supports",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 all class F1",
+      "passed": true
+    },
+    {
+      "check": "5042/4/A1 confusion",
+      "passed": true
+    },
+    {
+      "check": "5042/4 paired fold delta",
+      "passed": true
+    },
+    {
+      "check": "5042/4 discordant predictions",
+      "passed": true
+    },
+    {
+      "check": "5042/4 <=8MiB checkpoint",
+      "passed": true
+    },
+    {
+      "check": "5042/4 bundle CRC",
+      "passed": true
+    },
+    {
+      "check": "5042/4 bundle payload byte readback",
+      "passed": true
+    },
+    {
+      "check": "5042/H1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "5042/H1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "5042/H1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "5042/H1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "5042/A1 full OOF coverage",
+      "passed": true
+    },
+    {
+      "check": "5042/A1 assembled OOF identity",
+      "passed": true
+    },
+    {
+      "check": "5042/A1 pooled F1",
+      "passed": true
+    },
+    {
+      "check": "5042/A1 pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "1042/H1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "1042/H1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "2042/H1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "2042/H1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "3042/H1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "3042/H1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "4042/H1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "4042/H1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "5042/H1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "5042/H1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "H1 grand mean F1",
+      "passed": true
+    },
+    {
+      "check": "H1 mean pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "H1 seed SD F1",
+      "passed": true
+    },
+    {
+      "check": "H1 all mean recalls",
+      "passed": true
+    },
+    {
+      "check": "H1 recall seed SDs",
+      "passed": true
+    },
+    {
+      "check": "1042/A1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "1042/A1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "2042/A1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "2042/A1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "3042/A1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "3042/A1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "4042/A1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "4042/A1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "5042/A1 independent fold mean",
+      "passed": true
+    },
+    {
+      "check": "5042/A1 fold SD",
+      "passed": true
+    },
+    {
+      "check": "A1 grand mean F1",
+      "passed": true
+    },
+    {
+      "check": "A1 mean pooled accuracy",
+      "passed": true
+    },
+    {
+      "check": "A1 seed SD F1",
+      "passed": true
+    },
+    {
+      "check": "A1 all mean recalls",
+      "passed": true
+    },
+    {
+      "check": "A1 recall seed SDs",
+      "passed": true
+    },
+    {
+      "check": "exact50 fits25 pairs",
+      "passed": true
+    },
+    {
+      "check": "primary replicate means",
+      "passed": true
+    },
+    {
+      "check": "primary mean",
+      "passed": true
+    },
+    {
+      "check": "all replicate signs",
+      "passed": true
+    },
+    {
+      "check": "replicate t interval",
+      "passed": true
+    },
+    {
+      "check": "seed-bootstrap full exact reconstruction",
+      "passed": true
+    },
+    {
+      "check": "seed bootstrap quantiles",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_image_weighted_accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_image_weighted_macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_image_weighted_balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_image_weighted_recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_image_weighted_recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_image_weighted_recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_equal_component_weighted_accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_equal_component_weighted_macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_equal_component_weighted_balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_equal_component_weighted_recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_equal_component_weighted_recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 pooled_equal_component_weighted_recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_A1 first16 shared-component draws independently reconstructed",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_image_weighted_accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_image_weighted_macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_image_weighted_balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_image_weighted_recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_image_weighted_recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_image_weighted_recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_equal_component_weighted_accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_equal_component_weighted_macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_equal_component_weighted_balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_equal_component_weighted_recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_equal_component_weighted_recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C pooled_equal_component_weighted_recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "H1_minus_C first16 shared-component draws independently reconstructed",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_image_weighted_accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_image_weighted_macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_image_weighted_balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_image_weighted_recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_image_weighted_recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_image_weighted_recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_equal_component_weighted_accuracy quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_equal_component_weighted_macro_f1 quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_equal_component_weighted_balanced_recall quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_equal_component_weighted_recall_Corrected quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_equal_component_weighted_recall_Normal quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C pooled_equal_component_weighted_recall_Reversal quantile",
+      "passed": true
+    },
+    {
+      "check": "A1_minus_C first16 shared-component draws independently reconstructed",
+      "passed": true
+    }
+  ],
+  "completed_unique_pairs": 25,
+  "completed_fits": 50,
+  "fresh_checkpoint_readbacks": [
+    {
+      "base_seed": 1042,
+      "fold": 0,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 0,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 1,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 1,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 2,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 2,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 3,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 3,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 4,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 1042,
+      "fold": 4,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 0,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 0,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 1,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 1,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 2,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 2,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 3,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 3,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 4,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 2042,
+      "fold": 4,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 0,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 0,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 1,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 1,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 2,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 2,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 3,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 3,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 4,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 3042,
+      "fold": 4,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 0,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 0,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 1,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 1,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 2,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 2,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 3,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 3,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 4,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 4042,
+      "fold": 4,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 0,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 0,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 1,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 1,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 2,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 2,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 3,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 3,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 4,
+      "arm": "H1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    },
+    {
+      "base_seed": 5042,
+      "fold": 4,
+      "arm": "A1",
+      "max_abs_probability_error": 0.0,
+      "labels_identical": true,
+      "full_weights_sha256_verified": true
+    }
+  ],
+  "implementation": "separate sklearn arithmetic and interval readbacks in same environment, not external lab",
+  "all_original_payloads_preserved": true,
+  "utc": "2026-10-22T08:37:16.835371+00:00"
+}

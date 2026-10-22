@@ -1,0 +1,5 @@
+# Figure source and inputs
+
+The archive contains complete generation source and the exact aggregate inputs. All seven Pass5 SVG/PDF/PNG sets are byte-identical recovered originals. To regenerate their layout, use the supplied `Pass5/figures/export_figures_reliably.py` with the pinned environment; original export instructions and captions are preserved. Regenerated containers may have different metadata, so preserved original hashes remain authoritative.
+
+From the extracted `Pass6` directory run `python src/figures_pass6.py` after installing the source package's pinned requirements and scipy. Exports go to `figures/Pass6`: four new figures, each editable SVG, vector PDF and lossless 600-DPI PNG. Captions identify conditioning, seed ranges, class regressions and cost definitions. Dependency manifests bind plots to real verified results. `src/figure_qa.py` additionally expects the immutable recovered reference at `Pass6/reference` for preservation checks; generation itself needs only the included aggregate inputs. Fonts are DejaVu Sans; SVG text remains editable and PDF fonts are embedded.

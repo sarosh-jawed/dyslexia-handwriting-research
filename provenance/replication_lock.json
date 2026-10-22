@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-22T05:38:28.132653+00:00",
+  "stage": "after paired fit/validation-only smoke and source/model audit, before all50 full fits and all new seed outer predictions",
+  "protocol_sha256": "cd2575e1d65feea839de0badf2e3fb3059f132467e330676bb46b230aab0fb55",
+  "source_sha256": {
+    "src/accepted_statistics.py": "1e26da133b9631c7b607ebac4c05f3b2318d3116da5b8dc8a0376a16c039fad4",
+    "src/audit_pass5.py": "918968dfbf1372acbe25f6fb670aa6e96bc9ae2e1a875dcf5598ebe078c3e201",
+    "src/cnn_reference.py": "46ad75bd2498a0aa27681e19eeab852d08985be269259c3fe4ff4db4b385b002",
+    "src/common.py": "61850eb47150dd2d91e399f008991ae5a2e79e8aa124bbb2adfec979e91fc2a1",
+    "src/hybrid.py": "7d1b1e24574f38cbb350a3e4a53e2fd194edeb461dbd587d053f4198ae0b8968",
+    "src/pair_io.py": "b0e5632e793bafad97dc09bca9009ba8c2f35f8fc8762f4f035da6c738c7d183",
+    "src/pair_train.py": "77bdc55fdc9636e591d1a59e7f6170bd2318273b8c5f92e0133e675e5317c940",
+    "src/replay_pair.py": "f0a1a517a4d89e1c416cae4f3641be48e846e4ce6c64e60db57e549fb7e0974b",
+    "src/run_replication.py": "da4756ecbc67eea33528dc0d531a0c22f4095dc252fd1e5c4cecdbb60823a963"
+  },
+  "immutable_file_sha256": {
+    "data/X28.npy": "fb5c15606fa2962d862443ed396cd4beecdf5da8084e1ce8e7e224eda5d36bf3",
+    "data/y.npy": "8ee3569ff9278ea3651a995aa8c788aad0881a8adb34cd944a4a19c88b218c33",
+    "data/fold.npy": "e49d77582ec343a4e4fa9a546b3759de7163f9dae8302821639189145d271900",
+    "data/subset.csv": "26532b19ed342d55d1eeacfcc7c47565d0f2f93e3ff1fadba1776a331e561473",
+    "controls/fold0/restored_model_weights.npz": "42db4d6f520f4e8849fb7e56b45811984c51d0588f144b17f30c29f54166e04a",
+    "controls/fold0/sample_indices.npz": "120e6f02d326e6affb594dc0fbf0519719c16261e0f1eabd32542ce06bc6652f",
+    "controls/fold1/restored_model_weights.npz": "91638193ce6ae628074c4081c8cbeecc29c8049c72a3d9688214135ec1348128",
+    "controls/fold1/sample_indices.npz": "94d2b6bced79e79f6192560802bd1c9fc8da234f910416c89e090483d7057be0",
+    "controls/fold2/restored_model_weights.npz": "2f1e2b816e0256b28615c9e02258878fdd3c7d9f96f8efbf4c053550b327a08b",
+    "controls/fold2/sample_indices.npz": "22e8996ea4c7c20a8184e4695c97c25c8e0ad60e9ac2cf183670d4a705752662",
+    "controls/fold3/restored_model_weights.npz": "4d5e60f88426971349ed5ef2899f9dfbdaa8b38eece6a2255dd2032457bc7fda",
+    "controls/fold3/sample_indices.npz": "d81af7b4b0565d5e9be7f8eabb6e2de51d457c0792270b4c4b6fd59e9dac710b",
+    "controls/fold4/restored_model_weights.npz": "0d8701212f8a9622cfca9a7edd3b9bd3eee44bfb18894318f94812ff0829550e",
+    "controls/fold4/sample_indices.npz": "8a5d002df5dd1a6defc4ecc8b5e82484810a4d5646c6be73c5c8b3baa567e8a7"
+  },
+  "tests_sha256": {
+    "tests/test_replication.py": "aa732631600a993f8c8b447b28e21b7963444070e974e847e4816ceaa76c8353"
+  },
+  "smoke_qc_sha256": "738052c0540205633c34d8afed4894db2bfd2b994f5315759d2589c535404768",
+  "Pass5_model_audit_sha256": "274b8b59dcbeb1ae11b7b55f73e291a9847022d71772515478f0123224814073"
+}

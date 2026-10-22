@@ -1,0 +1,174 @@
+--- saved_checkpoint/src/figures_pass6.py
++++ recovered_final/src/figures_pass6.py
+@@ -36,7 +36,7 @@
+     names=['Saved CNN','Pass5 H1','Pass5 A1','Pass6 H1 mean','Pass6 A1 mean'];values=[old['C']['mean_fold_macro_f1'],old['H1']['mean_fold_macro_f1'],old['A1']['mean_fold_macro_f1'],grand['H1'].macro_f1,grand['A1'].macro_f1]
+     colors=[COL['C'],COL['H1'],COL['A1'],COL['H1'],COL['A1']]
+     for i,(v,c) in enumerate(zip(values,colors)):
+-        axs[0].scatter(v*100,i,color=c,s=43);axs[0].annotate(f'{v*100:.3f}',(v*100,i),xytext=(6,0),textcoords='offset points',va='center',fontsize=8)
++        axs[0].scatter(v*100,i,color=c,s=43);axs[0].annotate(f'{v*100:.3f}',(v*100,i),xytext=(6,8 if i>=3 else 0),textcoords='offset points',va='bottom' if i>=3 else 'center',fontsize=8)
+         if i>=3:
+             arm='H1' if i==3 else 'A1';q=t[(t.scope=='replicate_unweighted_fold_mean')&(t.arm==arm)].macro_f1.to_numpy()*100;axs[0].plot([q.min(),q.max()],[i,i],color=c,linewidth=1.2,alpha=.6)
+     axs[0].set(yticks=range(5),yticklabels=names,xlabel='Mean fold macro-F1 (%) • zoomed scale',title='CNN, historical fit and locked replication');axs[0].invert_yaxis();axs[0].margins(x=.24);grid(axs[0],'x')
+@@ -55,8 +55,8 @@
+             errs=np.array([grand[arm]['recall_'+c+'_seed_sd'] for c in CLASSES])*100;axs[0].errorbar(xx+offset,vals,yerr=errs,fmt='none',ecolor='#172C3B',capsize=3,linewidth=1)
+     axs[0].set(xticks=xx,xticklabels=CLASSES,ylabel='Pooled class recall (%)',ylim=(0,100),title='Recall • mean ± seed standard deviation');grid(axs[0])
+     for j,c in enumerate(CLASSES):
+-        vals=reps['recall_'+c+'_difference'].to_numpy()*100;axs[1].scatter(np.full(5,j)+np.linspace(-.09,.09,5),vals,color=COL['H1'],s=24,alpha=.8);axs[1].scatter(j,vals.mean(),marker='D',s=45,color='#172C3B');axs[1].annotate(f'{vals.mean():+.3f}',(j,vals.max()),xytext=(0,8),textcoords='offset points',ha='center',fontsize=8)
+-    axs[1].axhline(0,color='#9A4540',linestyle='--',linewidth=.9);axs[1].set(xticks=xx,xticklabels=CLASSES,ylabel='H1 − trained A1 recall (percentage points)',title='Every seed-specific class trade-off');axs[1].margins(y=.25);grid(axs[1])
++        vals=reps['recall_'+c+'_difference'].to_numpy()*100;axs[1].scatter(np.full(5,j)+np.linspace(-.09,.09,5),vals,color=COL['H1'],s=24,alpha=.8,label='Seed replicate' if j==0 else None);axs[1].scatter(j,vals.mean(),marker='D',s=45,color='#172C3B',label='Five-seed mean' if j==0 else None);axs[1].annotate(f'{vals.mean():+.3f}',(j,vals.mean()),xytext=(-9 if j==2 else 9,11),textcoords='offset points',ha='right' if j==2 else 'left',fontsize=8,bbox={'facecolor':'white','edgecolor':'none','pad':.5,'alpha':.85})
++    axs[1].axhline(0,color='#9A4540',linestyle='--',linewidth=.9);axs[1].set(xticks=xx,xticklabels=CLASSES,ylabel='H1 − trained A1 recall (percentage points)',title='Every seed-specific class trade-off');axs[1].margins(y=.25);grid(axs[1]);axs[1].legend(loc='lower left',frameon=False,fontsize=7)
+     h,l=axs[0].get_legend_handles_labels();fig.legend(h,l,ncol=3,loc='lower center',bbox_to_anchor=(.5,-.06),frameon=False);save(fig,'P6_03_class_recall_tradeoffs')
+ 
+     fig,axs=plt.subplots(2,2,figsize=(9,6.8),layout='constrained');xx=np.arange(3);arms=['C','H1','A1'];records=cost['records']
+@@ -71,13 +71,13 @@
+             v=[r['latency'][bs]['median_ms_per_image'] for r in records if r['arm']==a];ax.bar(i,np.median(v),color=COL[a]);ax.vlines(i,min(v),max(v),color='#172C3B',linewidth=1.4)
+         ax.set(xticks=xx,xticklabels=['CNN','H1','A1'],ylabel='Warmed CPU inference (ms / image)',title=f'Batch {bs} • median and range of five folds')
+     for ax in axs.flat:grid(ax)
+-    fig.text(.02,-.04,'Latency uses the first predeclared replicate (1042), all folds, on one post-fit runtime. Model-only timing; 150 calls per fold/batch.\nTraining bars exclude the unchanged CNN’s inherited cost; full accounting and all50 raw fit times accompany the results.',fontsize=8)
++    fig.text(.02,-.04,'Latency uses the first predeclared replicate (1042), all folds, on one post-fit runtime. Model-only timing; 150 calls per fold/batch.\nTraining bars exclude the unchanged CNN’s inherited cost; full accounting and all 50 raw fit times accompany the results.',fontsize=8)
+     save(fig,'P6_04_efficiency')
+     captions={
+       'P6_01_all_paired_seed_fold_differences':'Every within-fold H1-minus-trained-A1 macro-F1 difference across the five predefined seed replicates and five fixed folds. Colored points identify folds; white diamonds give the mean over five correlated folds within each replicate. No best seed was selected. Fold values are not treated as independent subject-level confirmations.',
+-      'P6_02_attention_ablation_and_uncertainty':'Left: saved CNN, original verified Pass5 H1/A1 and means of five new seed-replicate fold-mean macro-F1 scores; horizontal lines for Pass6 show observed seed ranges only. Right: the primary mean H1-A1 difference with an approximate Student-t interval over five seed-level fold means (df4, fixed data/CNN) and a separate 4000-draw recorded-component interval conditional on all50 fitted models. The component draw is shared across all seed models. The two intervals must not be interpreted as one unconditional population interval. Reused folds, unknown writers and frozen-CNN seed uncertainty remain outside their scope.',
++      'P6_02_attention_ablation_and_uncertainty':'Left: saved CNN, original verified Pass5 H1/A1 and means of five new seed-replicate fold-mean macro-F1 scores; horizontal lines for Pass6 show observed seed ranges only. Right: the primary mean H1-A1 difference with an approximate Student-t interval over five seed-level fold means (df = 4, fixed data/CNN) and a separate 4000-draw recorded-component interval conditional on all 50 fitted models. The component draw is shared across all seed models. The two intervals must not be interpreted as one unconditional population interval. Reused folds, unknown writers and frozen-CNN seed uncertainty remain outside their scope.',
+       'P6_03_class_recall_tradeoffs':'Pooled recalls for all three operational visual classes. Pass6 bars average the five replicate-specific pooled recalls; error bars are one standard deviation across branch-training seed replicates, not subject-level confidence limits. Right: all five paired H1-minus-trained-A1 recall differences and their means. Regressions are shown. These classes are not dyslexia diagnoses.',
+-      'P6_04_efficiency':'Stored parameter counts retain inactive attention weights in A1 for matched initialization and storage. Active branch counts are separately recorded. New five-fold branch-fitting time is summarized across five replicates with observed ranges. Inherited CNN training is not repeated and is excluded from these training bars. Latency uses matched current hardware and the first predeclared seed1042 for all five folds: tf.function, preprocessed tensors,10 warmups and150 measured calls per fold and batch size. Bars show medians of fold medians and vertical lines their range. No claim of a pruned or faster A1 is inferred from inactive parameter count alone.'}
++      'P6_04_efficiency':'Stored parameter counts retain inactive attention weights in A1 for matched initialization and storage. Active branch counts are separately recorded. New five-fold branch-fitting time is summarized across five replicates with observed ranges. Inherited CNN training is not repeated and is excluded from these training bars. Latency uses matched current hardware and the first predeclared seed 1042 for all five folds: tf.function, preprocessed tensors, 10 warmups and 150 measured calls per fold and batch size. Bars show medians of fold medians and vertical lines their range. No claim of a pruned or faster A1 is inferred from inactive parameter count alone.'}
+     (OUT/'FIGURE_CAPTIONS.md').write_text('\n\n'.join('## '+n+'\n'+v for n,v in captions.items())+'\n')
+     deps=[ROOT/'Pass6_Attention_Replication_Results.csv',ROOT/'analysis/primary_attention_result.json',ROOT/'analysis/measured_costs.json',ROOT/'analysis/training_costs.json',ROOT/'provenance/Pass5_complete_model_audit.json',ROOT/'protocol.json',Path(__file__)]
+     (OUT/'FIGURE_DEPENDENCIES.json').write_text(json.dumps({str(p.relative_to(ROOT)):sha(p) for p in deps},indent=2)+'\n')
+--- saved_checkpoint/src/independent_replication_qc.py
++++ recovered_final/src/independent_replication_qc.py
+@@ -1,6 +1,7 @@
+ """Separate sklearn metrics, interval readback and all50 fresh model readbacks."""
+ from common import *
+ from pair_io import restore,bn_sha
++from hybrid import build
+ from sklearn.metrics import accuracy_score,f1_score,confusion_matrix,recall_score,precision_score
+ from scipy.stats import t as student_t
+ import datetime,zipfile,gc
+@@ -24,6 +25,8 @@
+             ids=np.load(pair/'sample_indices.npz');ref=np.load(ROOT/'controls'/f'fold{k}/sample_indices.npz')
+             ck(f'{base}/{k} exact original membership',all(np.array_equal(ids[n],ref[n]) for n in ref.files));test=ids['test'];ck(f'{base}/{k} saved outer indices',np.array_equal(test,np.flatnonzero(fold==k)))
+             for a,b in [('fit','validation'),('fit','test'),('validation','test')]:ck(f'{base}/{k} no {a}-{b} group overlap',not set(g[ids[a]])&set(g[ids[b]]))
++            fresh=build(k,True,base+k);initial_attention=[a.copy() for a in fresh.attention.get_weights()];initial_LN1=[a.copy() for a in fresh.ln1.get_weights()]
++            ck(f'{base}/{k} independent initial full hash',weight_sha(fresh)==pstat['matched_initialization_sha256']);del fresh;gc.collect()
+             preds={}
+             for arm in ['H1','A1']:
+                 s=json.loads((pair/arm/'status.json').read_text());hist=json.loads((pair/arm/'history.json').read_text());fitcount+=1
+@@ -32,6 +35,10 @@
+                 ck(f'{base}/{k}/{arm} freeze and gradient',s['CNN_and_BN_unchanged'] and s['gradient_probe']['frozen_CNN_and_BatchNorm_after_step'] and (s['gradient_probe']['attention_gradient_L2']>0 if arm=='H1' else s['gradient_probe']['attention_gradient_L2']==0))
+                 ck(f'{base}/{k}/{arm} checkpoint byte hash',sha(pair/arm/'branch_weights.npz')==s['checkpoint']['sha256'])
+                 m=restore(k,base+k,arm,pair/arm/'branch_weights.npz',s['full_final_weights_sha256']);ck(f'{base}/{k}/{arm} frozen and BN bytes',m.frozen_sha()==s['frozen_sha256'] and bn_sha(m)==s['BN_sha256'])
++                attention_change=float(np.sqrt(sum(np.square(a-b).sum() for a,b in zip(initial_attention,m.attention.get_weights()))))
++                ck(f'{base}/{k}/{arm} actual restored attention change',attention_change>0 if arm=='H1' else attention_change==0)
++                ck(f'{base}/{k}/{arm} attention change matches logged value',np.isclose(attention_change,s['attention_weight_change_L2'],atol=1e-10,rtol=1e-7))
++                if arm=='A1':ck(f'{base}/{k} disabled LN1 unchanged',all(np.array_equal(a,b) for a,b in zip(initial_LN1,m.ln1.get_weights())))
+                 prob=batched(m,x[test]);saved=np.load(pair/arm/'test_probabilities.npy');a=np.load(pair/arm/'test_predictions.npy');ck(f'{base}/{k}/{arm} valid arrays',saved.shape==(len(test),3) and np.isfinite(saved).all() and (saved>=0).all() and np.allclose(saved.sum(1),1,atol=1e-6));ck(f'{base}/{k}/{arm} stored argmax',np.array_equal(saved.argmax(1),a))
+                 ck(f'{base}/{k}/{arm} fresh probability restoration',np.allclose(prob,saved,atol=1e-6,rtol=1e-5));ck(f'{base}/{k}/{arm} fresh classification restoration',np.array_equal(prob.argmax(1),a))
+                 if arm=='H1':
+--- saved_checkpoint/src/package_final.py
++++ recovered_final/src/package_final.py
+@@ -86,6 +86,8 @@
+         source[name]=ROOT/name
+     source['provenance/original_Pass5_payload_manifest.json']=ROOT/'reference/SOURCE_AND_FILE_MANIFEST.json'
+     source[change.name]=change;source[fmt.name]=fmt
++    source['POST_INTERRUPTION_RECOVERY.md']=ROOT/'POST_INTERRUPTION_RECOVERY.md'
++    source['provenance/source_restoration_diffs.patch']=ROOT/'provenance/source_restoration_diffs.patch'
+     sourcezip=zip_verified('FINAL_Source_Code.zip','FINAL_Source_Code',source)
+     # Portable figure workspace: original exports/source and exact aggregate inputs.
+     figs={}
+@@ -120,7 +122,7 @@
+             saved=j(f'results/seed{base}/fold{fold}/bundle.json');assert r['sha256']==saved['sha256'];bundles.append(r)
+     recovery=j('recovered_pass5/Pass5_Recovery_Parts_Manifest.json')
+     index=write('FINAL_Models_and_Predictions_Index.json',json.dumps({'status':'all50 fits independently restored','paired_bundles':bundles,'original_recovery':recovery,'serialization_notes':'MODEL_CHECKPOINT_FORMAT.md','predictions_package':record(resultszip,'derived_verified_predictions_and_metrics')},indent=2)+'\n')
+-    preservation=[]
++    preservation=[{'classification':'unavailable_historical_container','path':'historical/original_full_Pass5.zip','bytes':'','sha256':'','verification':'Historical reported size 93259885 and SHA256 5ef8c3190ccad382aa99249512bdc450d8b06722e8fe7f499a4e4284f495e186 are metadata only; original complete ZIP byte stream unavailable. All302 payloads independently recovered.'}]
+     for r in old:preservation.append({'classification':'recovered_verified_original','path':'Pass5/'+r['path'],'bytes':r['bytes'],'sha256':r['sha256'],'verification':'original size and SHA match; original models and predictions independently read back'})
+     for folder in ['src','tests','analysis','results','figures/Pass6']:
+         for p in files(ROOT/folder):
+@@ -131,7 +133,7 @@
+         w=csv.DictWriter(f,fieldnames=['classification','path','bytes','sha256','verification']);w.writeheader();w.writerows(preservation)
+     # Private evidence excludes authenticated transfer responses/URLs and helper internals.
+     evidence={}
+-    excluded_prefixes=('library_','recovery_upload','materialization_')
++    excluded_prefixes=('library_','recovery_upload','materialization_','source_checkpoint_upload','final_upload')
+     for p in files(ROOT/'provenance'):
+         if p.name.startswith(excluded_prefixes):continue
+         if p.suffix not in ['.json','.log','.txt','.diff']:continue
+@@ -139,8 +141,11 @@
+     for p in files(ROOT/'results'):
+         if p.suffix=='.json':evidence['results/'+str(p.relative_to(ROOT/'results'))]=p
+     for n in ['FINAL_Independent_QC.md','FINAL_Preservation_Change_Manifest.csv','SOURCE_CHANGE_REGISTER.md','MODEL_CHECKPOINT_FORMAT.md']:evidence[n]=OUT/n
++    evidence['POST_INTERRUPTION_RECOVERY.md']=ROOT/'POST_INTERRUPTION_RECOVERY.md'
+     qczip=zip_verified('FINAL_Private_QC.zip','FINAL_Private_QC',evidence)
+-    advisor={p.name:p for p in [OUT/'README_FOR_DR_TAUFIQUE_FINAL.md',OUT/'FINAL_Results_and_Ablations.csv',OUT/'METRIC_DEFINITIONS.md',sourcezip,figurezip,index,fmt]}
++    embed_predictions=sum(p.stat().st_size for p in [sourcezip,figurezip,resultszip])<LIMIT-300000
++    contents=write('ADVISOR_PACKAGE_CONTENTS.md','# Advisor package contents\n\nThe main handoff contains the research summary, results table, runnable source ZIP, scientific figures and model index. Extract nested ZIPs before using their instructions.\n\n'+('The raw predictions and analysis ZIP is embedded.\n\n' if embed_predictions else 'Send FINAL_Results_and_Predictions.zip alongside this handoff.\n\n')+'For full model verification, also send all 25 Pass6_Pair_*.zip bundles. Each contains both branches and its CNN fold. For full training reproduction, also send the 12 Pass5 recovery parts, manifest and reconstruction helper/instructions. Exact hashes are supplied. Each download is <=8 MiB.\n\nFINAL_Private_QC.zip and FINAL_Independent_QC.md are separate private researcher records. No files were sent automatically to the advisor.\n')
++    advisor={p.name:p for p in [OUT/'README_FOR_DR_TAUFIQUE_FINAL.md',OUT/'FINAL_Results_and_Ablations.csv',OUT/'METRIC_DEFINITIONS.md',sourcezip,figurezip,index,fmt,contents]+([resultszip] if embed_predictions else [])}
+     advisorzip=zip_verified('FINAL_Advisor_Handoff.zip','FINAL_Advisor_Handoff',advisor)
+     artifacts=[]
+     for p in sorted(OUT.iterdir()):
+--- saved_checkpoint/src/write_final_reports.py
++++ recovered_final/src/write_final_reports.py
+@@ -10,6 +10,11 @@
+     grand={a:t[(t.scope=='mean_of_five_seed_replicates')&(t.arm==a)].iloc[0] for a in ['H1','A1']};rep=t[t.scope=='replicate_paired_mean'];h1=grand['H1'];a1=grand['A1'];gain=(h1.macro_f1-old['C']['mean_fold_macro_f1'])*100
+     sci='The repeated experiment supports an exploratory attention advantage under both reported conditional checks.' if d['attention_superiority_supported_on_both_conditional_checks'] else 'The repeated experiment does not establish a reliable predictive advantage from self-attention over the trained attention-disabled branch.'
+     recommend='Present the spatially preserved frozen-CNN hybrid as the tested engineering contribution, together with the full attention ablation. Retain the conditional scope of the attention result.' if d['attention_superiority_supported_on_both_conditional_checks'] else 'Present the verified CNN-to-hybrid improvement as the engineering result. State that attention-specific superiority was not established. The trained nonattention branch is a competitive control; do not claim that the Transformer caused the CNN improvement or is essential.'
++    attention_disadvantage=(p['mean_difference']<0 and p['approximate_seed_t_ci95'][1]<0 and p['component_conditional_ci95'][1]<0)
++    if attention_disadvantage:
++        sci='H1 scored below the trained A1 control in all five replicate means. Both separate conditional intervals favor A1. This locked replication shows an attention disadvantage on the primary endpoint within the fixed study; it does not establish that attention is generally harmful.'
++        recommend='Use the trained A1 spatial CNN correction branch as the best-supported model family from this experiment, reporting its mean across all five seeds. Preserve H1 as the controlled negative comparison. The CNN improvement cannot be credited to self-attention. Do not select a best seed, claim a pruned deployment model, or begin another architecture search.'
++    (ROOT/'analysis/scientific_recommendation.json').write_text(json.dumps({'attention_disadvantage_on_both_conditional_checks':attention_disadvantage,'interpretation':sci,'recommendation':recommend,'basis':'complete predeclared 50-fit results; reporting interpretation only, no training or metric changes'},indent=2)+'\n')
+     def interval(v):return f'[{v[0]*100:+.4f}, {v[1]*100:+.4f}]'
+     table='| Configuration | Pooled accuracy / mean pooled accuracy | Mean fold macro-F1 |\n|---|---:|---:|\n'
+     for label,acc,f1 in [('Saved CNN',old['C']['pooled_accuracy'],old['C']['mean_fold_macro_f1']),('Original Pass5 H1',old['H1']['pooled_accuracy'],old['H1']['mean_fold_macro_f1']),('Original Pass5 A1',old['A1']['pooled_accuracy'],old['A1']['mean_fold_macro_f1']),('Pass6 H1, mean of five seeds',h1.accuracy,h1.macro_f1),('Pass6 A1, mean of five seeds',a1.accuracy,a1.macro_f1)]:table+=f'| {label} | {acc*100:.4f}% | {f1:.6f} |\n'
+@@ -29,17 +34,17 @@
+ 
+ The new H1-versus-A1 primary effect is **{p['mean_difference']*100:+.4f} macro-F1 percentage points**, averaging five fold differences within each replicate, then averaging the five replicates. It is positive in **{p['positive_replicates']}/5 replicates** and **{p['positive_fold_seed_pairs']}/25 fold–seed pairs**. The approximate 95% interval across the five seed-level means is **{interval(p['approximate_seed_t_ci95'])} pp**. The separate recorded-component interval, conditional on all 50 fitted models, is **{interval(p['component_conditional_ci95'])} pp**.
+ 
+-Across the five new replicates, H1 differs from the saved CNN by **{gain:+.4f} macro-F1 percentage points** and **{(h1.accuracy-old['C']['pooled_accuracy'])*100:+.4f} accuracy points**. The recorded-component interval for the new H1-versus-CNN macro-F1 effect is **{interval(comp['H1_minus_C']['macro_f1_ci95'])} pp**, conditional on the saved predictions and grouping. The original Pass5 H1-versus-CNN macro-F1 gain was +1.3631 pp, with its preserved component-conditional interval [+0.8585, +1.9716] pp. Neither comparison establishes unseen-writer generalization.
++Across the five new replicates, H1 differs from the saved CNN by **{gain:+.4f} macro-F1 percentage points** and **{(h1.accuracy-old['C']['pooled_accuracy'])*100:+.4f} accuracy points**. The recorded-component interval for the new H1-versus-CNN macro-F1 effect is **{interval(comp['H1_minus_C']['macro_f1_ci95'])} pp**, conditional on the saved predictions and grouping. The trained A1 mean improves on the saved CNN by **{(a1.macro_f1-old['C']['mean_fold_macro_f1'])*100:+.4f} macro-F1 points** and **{(a1.accuracy-old['C']['pooled_accuracy'])*100:+.4f} accuracy points**; its component-conditional macro-F1 interval is **{interval(comp['A1_minus_C']['macro_f1_ci95'])} pp**. These comparisons do not establish unseen-writer generalization.
+ 
+ **Attention verdict:** {sci} Attention is trainable and used by H1; numerical use alone does not establish added predictive value. No best seed was selected.
+ 
+ {recall}
+ 
+-The original H1 worsened Normal recall by 1.654 points; the new H1 mean changes it by {(h1['recall_Normal']-old['C']['recalls'][1])*100:+.3f} points. Class regressions remain part of the result. Both branches retain 878,375 stored parameters, 14.58% above the 766,627-parameter CNN. Active trainable branch counts are H1 {active['H1']:,} and A1 {active['A1']:,}; inactive A1 tensors remain stored. Current warmed batch-1 inference is {latency['C']['1']:.4f}ms/image for CNN, {latency['H1']['1']:.4f} for H1 and {latency['A1']['1']:.4f} for A1. Training costs and every class/fold/seed regression are included.
++The original H1 worsened Normal recall by 1.654 points; the new H1 mean changes it by {(h1['recall_Normal']-old['C']['recalls'][1])*100:+.3f} points. The new A1 mean changes Normal recall by {(a1['recall_Normal']-old['C']['recalls'][1])*100:+.3f} points. Class regressions remain part of the result. Both branches retain 878,375 stored parameters, 14.58% above the 766,627-parameter CNN. Active trainable branch counts are H1 {active['H1']:,} and A1 {active['A1']:,}; inactive A1 tensors remain stored. Current warmed batch-1 inference is {latency['C']['1']:.4f}ms/image for CNN, {latency['H1']['1']:.4f} for H1 and {latency['A1']['1']:.4f} for A1. No pruned A1 deployment model was tested. Training costs and every class/fold/seed regression are included.
+ 
+ **Recommendation:** {recommend} This final pass closes model optimization; it does not launch another architecture search.
+ 
+-To inspect or reproduce: read `FINAL_Source_Code/README.md`, install the pinned Linux/Python 3.12 environment, recover the original data/controls from the verified Pass5 parts, then run the supplied smoke, replication, analysis and QC commands. `src/hybrid.py` is the implementation; `protocol.json` and the source lock define the run. `FINAL_Results_and_Ablations.csv` contains the original verified results and all repeated comparisons. `FINAL_Figures.zip` retains the seven correct Pass5 figures and adds four Pass6 figures, each SVG/vector PDF/600-DPI PNG. `FINAL_Models_and_Predictions_Index.json` identifies every private model bundle and recovery part with exact hashes. The separate `FINAL_Independent_QC.md` is the private audit record.
++For reproduction, follow `FINAL_Source_Code/README.md`; `src/hybrid.py`, `protocol.json` and the source lock define the implementation. The results CSV preserves all comparisons. The figure package contains seven original and four new figure sets, each SVG/vector PDF/600-DPI PNG. The model index provides exact checkpoint/recovery hashes. The separate `FINAL_Independent_QC.md` is the private audit record.
+ 
+ The study has 6,563 operational visual labels and 5,568 recorded groups. These reused folds remain exploratory. The intervals condition on a fixed dataset and CNN; they do not cover unknown writers, full-CNN retraining, source shifts or clinical validity. The five training-seed streams are not five new datasets. The prior adverse source-guard finding remains unchanged. No manuscript was edited, no public repository was created and no advisor was contacted.
+ '''
+@@ -51,7 +56,7 @@
+     recover=j('recovered_pass5/Pass5_Recovery_Parts_Manifest.json')
+     private=f'''# Final independent QC and reproducibility record
+ 
+-Status: **completed 50 full fits and 25 matched pairs**, with **{q['n_checks']} separate replication checks passed**. This is a separate implementation and readback in the same execution environment, not an external laboratory replication.
++The post-interruption recovery restored all 25 authentic saved model bundles and the immutable source lock. Derived metrics, reports, figures, model-readback QC and current inference costs were regenerated after the temporary workspace reset; no models were refitted. Details and distinctions are in `POST_INTERRUPTION_RECOVERY.md`.\n\nStatus: **completed 50 full fits and 25 matched pairs**, with **{q['n_checks']} separate replication checks passed**. This is a separate implementation and readback in the same execution environment, not an external laboratory replication.
+ 
+ ## Recovery and provenance
+ 
+@@ -77,15 +82,15 @@
+ 
+ {seedtable}
+ 
+-Primary mean difference: {p['mean_difference']*100:+.6f}pp. Seed standard deviation: {p['seed_sd']*100:.6f}pp. Approximate seed-t interval(df4): {interval(p['approximate_seed_t_ci95'])}pp. Empirical five-replicate bootstrap sensitivity: {interval(p['seed_bootstrap_sensitivity_ci95'])}pp. Component-conditional interval: {interval(p['component_conditional_ci95'])}pp.
++Primary mean difference: {p['mean_difference']*100:+.6f} pp. Seed standard deviation: {p['seed_sd']*100:.6f} pp. Approximate seed-t interval (df = 4): {interval(p['approximate_seed_t_ci95'])} pp. Empirical five-replicate bootstrap sensitivity: {interval(p['seed_bootstrap_sensitivity_ci95'])} pp. Component-conditional interval: {interval(p['component_conditional_ci95'])} pp.
+ 
+ The Student-t summary assumes approximate independent branch RNG streams conditional on the same data, folds and frozen CNN. There are only five predeclared streams. Folds overlap and are averaged within seed; 25 fold scores are never treated as 25 independent datasets. Component resampling uses 4000 whole-group draws within saved fold with the **same multiplicities across all five seed models**. The verifier independently reconstructs 16 draws per contrast using sklearn, reads back every quantile and reconstructs the full seed bootstrap. Equal-component weighting is an explicitly different sensitivity endpoint. The seed and component intervals have separate conditioning and are not combined into an unconditional population CI. Unknown-writer identity, grouping-rule error, source shifts, original-CNN seed variability and model-selection optimism remain outside scope.
+ 
+-Every completed probability array is finite, normalized and indexed to the exact original test rows. Every study image has one OOF prediction per arm/replicate;32815 repeated predictions per arm still represent 6563 unique images. Confusion matrices, all precision/recall/F1/support values, discordant labels, favorable/adverse folds, seed variability, source-class errors and giant-component sensitivity are retained. Primary metrics are independently checked with sklearn. Original CNN and Pass 5 fit results are separate, never a sixth replication.
++Every completed probability array is finite, normalized and indexed to the exact original test rows. Every study image has one OOF prediction per arm/replicate; 32,815 repeated predictions per arm still represent 6563 unique images. Confusion matrices, all precision/recall/F1/support values, discordant labels, favorable/adverse folds, seed variability, source-class errors and giant-component sensitivity are retained. Primary metrics are independently checked with sklearn. Original CNN and Pass 5 fit results are separate, never a sixth replication.
+ 
+ ## Costs and limits
+ 
+-Recorded new branch-fit totals: H1 {totals['H1']['fit_minutes']:.3f}wall minutes / {totals['H1']['CPU_process_minutes']:.3f}process-CPU minutes; A1 {totals['A1']['fit_minutes']:.3f}wall minutes / {totals['A1']['CPU_process_minutes']:.3f}process-CPU minutes. These exclude prior CNN fit, disposable smoke, gradient probes, final checkpoint export, inference, QC and delivery overhead. Periodic progress snapshots are included within the recorded fit intervals. Full-pipeline accounting adds the authentic inherited CNN fit once per five-fold pipeline; no CNN was retrained. Raw fit/CPU times are in all 50 statuses.
++Recorded new branch-fit totals: H1 {totals['H1']['fit_minutes']:.3f} wall minutes / {totals['H1']['CPU_process_minutes']:.3f} process-CPU minutes; A1 {totals['A1']['fit_minutes']:.3f} wall minutes / {totals['A1']['CPU_process_minutes']:.3f} process-CPU minutes. These exclude prior CNN fit, disposable smoke, gradient probes, final checkpoint export, inference, QC and delivery overhead. Periodic progress snapshots are included within the recorded fit intervals. Full-pipeline accounting adds the authentic inherited CNN fit once per five-fold pipeline; no CNN was retrained. Raw fit/CPU times are in all 50 statuses.
+ 
+ Same-hardware inference was measured after fitting with the fixed first predeclared seed 1042, all five folds, batches 1/64, ten warmups and 150 calls per case. All raw samples, medians and p95 values are supplied. A1 retains inactive tensors; a smaller active count is not a demonstrated pruned deployment model or speed improvement. Training and inference costs are disclosed even if the larger hybrid scores better.
+ 
