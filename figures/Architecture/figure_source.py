@@ -1,83 +1,107 @@
-"""Render the H1/A1 model architecture diagram from verified model source."""
+"""Build the recorded frozen-CNN and spatial-correction architecture diagram.
+
+Run from any folder with: python figure_source.py
+Requires cairosvg and Pillow. Does not load models or alter experiments.
+"""
 from pathlib import Path
-import matplotlib
-matplotlib.use('Agg')
-matplotlib.rcParams['svg.fonttype'] = 'none'
-matplotlib.rcParams['pdf.fonttype'] = 42
-import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
-from matplotlib import patheffects
+from html import escape
+import io
+import cairosvg
+from PIL import Image
 
-ROOT = Path(__file__).resolve().parent
-COLORS = {
-    'ink':'#19314A', 'muted':'#566B7B', 'edge':'#7C90A0',
-    'frozen':'#EAF1F8', 'frozen_line':'#87A1B9',
-    'train':'#E4F4EE', 'train_line':'#86BCA7',
-    'fusion':'#FFF2DB', 'fusion_line':'#DAB678',
-    'output':'#EBE7F7', 'output_line':'#A69BCB'
-}
-fig, ax = plt.subplots(figsize=(17,9.5), facecolor='white')
-ax.set_xlim(0,17)
-ax.set_ylim(0,9.5)
-ax.set_axis_off()
+HERE = Path(__file__).resolve().parent
+OUT_SVG = HERE / "model_architecture.svg"
+OUT_PDF = HERE / "model_architecture.pdf"
+OUT_PNG = HERE / "model_architecture.png"
+WIDTH, HEIGHT = 2240, 1120
+parts = []
 
-def rect(x,y,w,h,fill,border,top,bottom='',fontsize=12, note_color=None):
-    ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0.02,rounding_size=0.17', linewidth=1.55,facecolor=fill,edgecolor=border,zorder=3))
+def add(s):
+    parts.append(s)
+
+def t(x, y, text, size=21, weight=400, color="#182f47", anchor="middle"):
+    add(f'<text x="{x}" y="{y}" font-family="DejaVu Sans, Arial, sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{color}">{escape(text)}</text>')
+
+def rect(x, y, w, h, fill, stroke, radius=17, sw=2):
+    add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>')
+
+def line(points, color="#506a83", sw=3, arrow=True):
+    s=" ".join(f"{x},{y}" for x,y in points)
+    suffix=' marker-end="url(#arrow)"' if arrow else ""
+    add(f'<polyline points="{s}" fill="none" stroke="{color}" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round"{suffix}/>')
+
+def box(x,y,w,h,fill,stroke,heading,sub,meta=None,heading_size=21):
+    rect(x,y,w,h,fill,stroke)
     cx=x+w/2
-    if bottom:
-        ax.text(cx,y+h*.61,top,ha='center',va='center',color=COLORS['ink'],size=fontsize,weight='semibold',zorder=4)
-        ax.text(cx,y+h*.28,bottom,ha='center',va='center',color=note_color or COLORS['muted'],size=10,zorder=4,linespacing=1.22)
+    if meta is None:
+        t(cx,y+42,heading,heading_size,700)
+        t(cx,y+76,sub,16,400,"#445f74")
     else:
-        ax.text(cx,y+h*.51,top,ha='center',va='center',color=COLORS['ink'],size=fontsize,weight='semibold',zorder=4)
+        t(cx,y+34,heading,20,700)
+        t(cx,y+65,sub,15,400,"#425c72")
+        t(cx,y+89,meta,15,400,"#425c72")
 
-def arr(start,end,via=None,color=None,width=1.75):
-    color=color or COLORS['edge']
-    pts=[start]+list(via or [])+[end]
-    for a,b in zip(pts[:-2],pts[1:-1]):
-        ax.plot([a[0],b[0]],[a[1],b[1]],color=color,lw=width,zorder=1,solid_capstyle='round')
-    ax.add_patch(FancyArrowPatch(pts[-2],pts[-1],arrowstyle='-|>',mutation_scale=17,lw=width,color=color,zorder=2,shrinkA=0,shrinkB=0))
+add(f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-labelledby="title desc">')
+add('<title id="title">Frozen CNN and gated spatial correction architecture</title>')
+add('<desc id="desc">One image enters frozen CNN blocks one through three and splits into the original frozen classifier above and a trainable token and spatial readout branch below. Both meet in a gated logit fusion. H1 retains the attention update and A1 suppresses the attention update during training.</desc>')
+add('<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M 0 1 L 8 5 L 0 9 Z" fill="#506a83"/></marker></defs>')
+add(f'<rect width="{WIDTH}" height="{HEIGHT}" fill="#ffffff"/>')
+t(70,71,"Frozen CNN with a gated spatial correction branch",43,700,"#18324b", "start")
+t(70,115,"Architecture used for the matched H1 attention and A1 attention-disabled experiments",23,400,"#597084","start")
+line([(70,137),(2170,137)],"#d3dfe7",2,False)
 
-ax.text(.53,9.03,'Gated spatial correction model',fontsize=23,fontweight='bold',color=COLORS['ink'],va='center')
-ax.text(.55,8.62,'Original CNN preserved  |  H1 tests self-attention  |  A1 disables the attention update',fontsize=12,color=COLORS['muted'])
-ax.plot([.5,16.5],[8.32,8.32],color='#E5ECF0',lw=1.2)
+# Group surfaces provide visual hierarchy without intersecting connectors.
+rect(995,166,665,235,"#f5f8fc","#e1eaf2",22,1.4)
+t(1028,203,"FROZEN CLASSIFICATION PATH",17,700,"#4a6381","start")
+rect(995,638,1030,235,"#f4fbf8","#d9ebe4",22,1.4)
+t(1028,676,"TRAINABLE SPATIAL CORRECTION PATH",17,700,"#2b7668","start")
 
-# Lane headings and backgrounds
-ax.add_patch(FancyBboxPatch((8.52,5.75),5.85,2.1,boxstyle='round,pad=0.02,rounding_size=0.20',fc='#F7F9FC',ec='#E2EAF1',lw=1.0,zorder=0))
-ax.add_patch(FancyBboxPatch((5.86,1.63),10.64,2.22,boxstyle='round,pad=0.02,rounding_size=0.20',fc='#F5FAF8',ec='#DCECE4',lw=1.0,zorder=0))
-ax.text(8.77,7.6,'FROZEN CNN PATH',fontsize=9.5,weight='bold',color='#5F7D96',zorder=4)
-ax.text(6.10,3.63,'TRAINABLE SPATIAL BRANCH',fontsize=9.5,weight='bold',color='#397B64',zorder=4)
+# Draw all connections first, behind labeled model boxes.
+line([(285,508),(350,508)])
+line([(610,508),(685,508)])
+line([(805,455),(805,288),(1050,288)])
+line([(1300,288),(1365,288)])
+line([(1615,288),(1840,288),(1840,450)])
+line([(805,560),(805,765),(1050,765)])
+line([(1305,765),(1365,765)])
+line([(1655,765),(1715,765)])
+line([(1850,710),(1850,575)])
+line([(1980,512),(2040,512)])
 
-rect(.5,4.45,1.95,1.22,'#F4F6F8','#9FB1C1','Input image','64 × 64 grayscale')
-rect(2.85,4.45,2.32,1.22,COLORS['frozen'],COLORS['frozen_line'],'Frozen CNN','Convolutional blocks 1 to 3')
-rect(5.55,4.45,2.43,1.22,COLORS['frozen'],COLORS['frozen_line'],'Spatial feature map','8 × 8 × 128')
-arr((2.45,5.06),(2.85,5.06));arr((5.17,5.06),(5.55,5.06))
+# Inputs and frozen CNN trunk.
+box(70,455,215,105,"#f7fafd","#9eb5c7","Input image","64 × 64 grayscale")
+box(350,455,260,105,"#eaf2f9","#8baac4","Frozen CNN blocks 1–3","Conv / BN / ReLU / pool",heading_size=18)
+box(685,455,245,105,"#eaf2f9","#8baac4","Spatial feature map","8 × 8 × 128")
 
-rect(8.80,6.24,2.66,1.08,COLORS['frozen'],COLORS['frozen_line'],'CNN block 4','4 × 4 × 128')
-rect(11.78,6.24,2.62,1.08,COLORS['frozen'],COLORS['frozen_line'],'Original classifier','Flatten, Dense 256, 3 logits')
-arr((7.98,5.42),(9.17,6.24),via=[(8.28,5.42),(8.28,6.10)])
-arr((11.46,6.78),(11.78,6.78))
+# Upper path preserves the original CNN classifier.
+box(1050,234,250,108,"#eaf2f9","#8baac4","Frozen CNN block 4","4 × 4 × 128")
+box(1365,234,250,108,"#eaf2f9","#8baac4","Original classifier","Flatten / Dense 256 / logits")
 
-rect(6.10,2.08,2.38,1.13,COLORS['train'],COLORS['train_line'],'Spatial tokens','64 × 64; learned positions')
-rect(8.77,2.08,3.02,1.13,COLORS['train'],COLORS['train_line'],'Attention and FFN','H1: 4 heads on  |  A1: update off')
-rect(12.10,2.08,3.05,1.13,COLORS['train'],COLORS['train_line'],'Spatial readout','2 × 2 pool, Dense 64, 3 logits')
-arr((6.50,4.45),(6.50,3.21))
-arr((8.48,2.645),(8.77,2.645));arr((11.79,2.645),(12.10,2.645))
+# The lower path includes a trainable attention module and spatial readout.
+box(1050,708,255,114,"#e4f5ee","#80b6a5","Spatial tokens","64 tokens × 64 values","Learned positions")
+box(1365,708,290,114,"#e4f5ee","#80b6a5","Attention and FFN","H1: 4-head attention ON","A1: attention update OFF")
+box(1715,708,270,114,"#e4f5ee","#80b6a5","Spatial readout","2 × 2 pool / Dense 64","3 correction logits")
 
-rect(14.35,4.45,2.14,1.17,COLORS['fusion'],COLORS['fusion_line'],'Gated fusion','CNN logits + gate × delta')
-rect(14.35,6.36,2.14,.99,COLORS['output'],COLORS['output_line'],'Softmax','Three image labels')
-arr((13.09,6.24),(14.35,5.05),via=[(13.09,5.93),(13.93,5.93),(13.93,5.05)])
-arr((14.20,3.21),(15.3,4.45),via=[(14.20,3.91),(15.3,3.91)])
-arr((15.42,5.62),(15.42,6.36))
+# Fusion and predictions.
+box(1705,449,275,126,"#fff2de","#dcb773","Gated logit fusion","CNN logits + gate × delta","Gate initially 0.1")
+box(2040,467,160,94,"#eee9fa","#b3a4d8","Softmax","3 image labels")
 
-ax.text(15.53,3.44,'Gate starts at 0.1',ha='center',size=10.5,color='#A16F30',zorder=4)
-ax.text(.62,3.73,'Fit only: crop-preserving shifts up to 2 pixels',fontsize=10.5,color=COLORS['muted'])
-
-ax.plot([.52,16.48],[1.18,1.18],color='#E5ECF0',lw=1.2)
-ax.text(.55,.77,'H1 and A1 use identical fold assignments, starting weights and training settings. All original CNN weights remain frozen.',fontsize=10.2,color=COLORS['muted'])
-ax.text(.55,.47,'The trained attention-disabled control A1 achieved the higher five-seed mean. Attention-specific improvement was not established.',fontsize=10.2,color=COLORS['muted'])
-fig.subplots_adjust(left=0,right=1,top=1,bottom=0)
-for fmt in ['svg','pdf','png']:
-    kw={'facecolor':'white','bbox_inches':'tight','pad_inches':.12}
-    if fmt=='png':kw['dpi']=360
-    fig.savefig(ROOT/f'model_architecture.{fmt}',format=fmt,**kw)
-plt.close(fig)
+# Footer uses separate bands with generous visual gutters.
+line([(70,900),(2170,900)],"#d3dfe7",2,False)
+t(75,945,"H1",19,700,"#257968","start")
+t(128,945,"Adds the learned attention update",19,400,"#3a5266","start")
+t(810,945,"A1",19,700,"#257968","start")
+t(860,945,"Trains with the attention update set to zero",19,400,"#3a5266","start")
+t(75,990,"Both branches share the same CNN checkpoint, original folds, training settings and starting branch weights.",19,400,"#3a5266","start")
+t(75,1030,"Reported result: the attention-disabled A1 performed better than H1 across all five seed means.",19,400,"#3a5266","start")
+t(75,1072,"Architecture source: src/cnn_reference.py, src/hybrid.py and protocol.json",15,400,"#60768a","start")
+add('</svg>')
+svg="\n".join(parts)+"\n"
+assert all(line == line.rstrip() for line in svg.splitlines())
+assert all(ord(c) not in (0x2014,) for c in svg)
+OUT_SVG.write_text(svg,encoding="utf-8",newline="\n")
+cairosvg.svg2pdf(bytestring=svg.encode(),write_to=str(OUT_PDF))
+png_bytes=cairosvg.svg2png(bytestring=svg.encode(),output_width=6720,output_height=3360)
+im=Image.open(io.BytesIO(png_bytes)).convert("RGB")
+im.save(OUT_PNG,dpi=(600,600),optimize=True)
+print('Saved',OUT_SVG,OUT_PDF,OUT_PNG)
