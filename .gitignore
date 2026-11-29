@@ -29,3 +29,12 @@ Thumbs.db
 /output/
 .env
 .env.*
+
+# Local reviewer-experiment inputs and generated outputs
+/revisions/work/
+/revisions/icrest2027_r2_r3/private/
+/revisions/icrest2027_r2_r3/qa/
+/revisions/icrest2027_r2_r3/tables/*
+!/revisions/icrest2027_r2_r3/tables/R2_source_results.csv
+!/revisions/icrest2027_r2_r3/tables/R3_model_summary.csv
+!/revisions/icrest2027_r2_r3/tables/R3_effects.csv

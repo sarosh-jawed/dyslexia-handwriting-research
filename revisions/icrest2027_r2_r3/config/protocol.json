@@ -1,0 +1,85 @@
+{
+  "R2": {
+    "sources": {
+      "S1": "UPPER_hyphen",
+      "S2": "lower_underscore",
+      "S3": "named",
+      "S4": "numeric",
+      "S5": "other"
+    },
+    "seed": 42,
+    "architecture": "new translated CNN per guarded source, shared by both frozen-backbone branches",
+    "validation": "first SGKF7 shuffled seed42 on retained pool"
+  },
+  "R3": {
+    "seeds": [
+      1042,
+      2042,
+      3042,
+      4042,
+      5042
+    ],
+    "actual_seed": "base + zero-based fold",
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "reference": "translated reference CNN, reset initialization and training RNG per run",
+    "historical_branches": "fixed Pass2 translated CNN per fold, varied branch RNG only"
+  },
+  "training": {
+    "batch": 64,
+    "epochs": 40,
+    "patience": 6,
+    "start_from_epoch": 5,
+    "criterion": "minimum validation loss from epoch 6, restored",
+    "adam_lr": 0.001,
+    "branch_clipnorm": 1,
+    "training_only_crop_free_shift": 2,
+    "one_fit_seconds_guard": 600,
+    "budget_failure": "save as incomplete; retry on suitable hardware with same scientific settings"
+  },
+  "analysis": {
+    "seed_accuracy": "pooled out-of-fold accuracy",
+    "f1": "unweighted mean fold macro F1 (all 3 classes)",
+    "R2_f1": "separate full-three and present-label F1, 0 if denominator zero; undefined precision/recall blank",
+    "CI": "4000 paired group resamples within fold, shared across models and seeds; conditional on fits; repeat-seed SD/paired effects separately",
+    "bootstrap_seed": 20261020
+  },
+  "input_hashes": {
+    "subset.csv": "26532b19ed342d55d1eeacfcc7c47565d0f2f93e3ff1fadba1776a331e561473",
+    "X28.npy": "fb5c15606fa2962d862443ed396cd4beecdf5da8084e1ce8e7e224eda5d36bf3",
+    "y.npy": "8ee3569ff9278ea3651a995aa8c788aad0881a8adb34cd944a4a19c88b218c33",
+    "fold.npy": "e49d77582ec343a4e4fa9a546b3759de7163f9dae8302821639189145d271900",
+    "image_identity_manifest.csv": "2a38de3c6d839fdc2e29d1033b46e5e4ab6c7b5e38e7528f87849940214e9f27"
+  },
+  "split_hashes": {
+    "F0": "120e6f02d326e6affb594dc0fbf0519719c16261e0f1eabd32542ce06bc6652f",
+    "F1": "94d2b6bced79e79f6192560802bd1c9fc8da234f910416c89e090483d7057be0",
+    "F2": "22e8996ea4c7c20a8184e4695c97c25c8e0ad60e9ac2cf183670d4a705752662",
+    "F3": "d81af7b4b0565d5e9be7f8eabb6e2de51d457c0792270b4c4b6fd59e9dac710b",
+    "F4": "8a5d002df5dd1a6defc4ecc8b5e82484810a4d5646c6be73c5c8b3baa567e8a7",
+    "S1": "c4de78a2682f9610550cddb6c5f97fea1418da17d08dd82c73ac890d06f3d681",
+    "S2": "d20ebe2fbe10fad43ed1e41a4e811a34abac7264b0eab447e9e0a12f17e907ca",
+    "S3": "b52cca9b61bd3058cfaef39a9d0e5e3307f15fc941c3a1f853693df6ee5ed88e",
+    "S4": "bbe207978fcf56635c06565b95441b3f42d15e66ac8db46013e6d7232676b971",
+    "S5": "2e5952580c1acfe7e2aa5781d526fa589d29c775d3b2929e7bb24d18e7258386"
+  },
+  "pass6_protocol_sha256": "cd2575e1d65feea839de0badf2e3fb3059f132467e330676bb46b230aab0fb55",
+  "pass6_source_sha256": {
+    "src/accepted_statistics.py": "1e26da133b9631c7b607ebac4c05f3b2318d3116da5b8dc8a0376a16c039fad4",
+    "src/audit_pass5.py": "918968dfbf1372acbe25f6fb670aa6e96bc9ae2e1a875dcf5598ebe078c3e201",
+    "src/cnn_reference.py": "46ad75bd2498a0aa27681e19eeab852d08985be269259c3fe4ff4db4b385b002",
+    "src/common.py": "61850eb47150dd2d91e399f008991ae5a2e79e8aa124bbb2adfec979e91fc2a1",
+    "src/hybrid.py": "7d1b1e24574f38cbb350a3e4a53e2fd194edeb461dbd587d053f4198ae0b8968",
+    "src/pair_io.py": "b0e5632e793bafad97dc09bca9009ba8c2f35f8fc8762f4f035da6c738c7d183",
+    "src/pair_train.py": "77bdc55fdc9636e591d1a59e7f6170bd2318273b8c5f92e0133e675e5317c940",
+    "src/replay_pair.py": "f0a1a517a4d89e1c416cae4f3641be48e846e4ce6c64e60db57e549fb7e0974b",
+    "src/run_replication.py": "da4756ecbc67eea33528dc0d531a0c22f4095dc252fd1e5c4cecdbb60823a963"
+  },
+  "original_loso_sha256": "9bddfd79fa8c221e2a218d62a949ce274e740ead99b463dff4857195fa106672",
+  "membership_sha256": "ec32271d6256d9c59e276da6b72645e19ce942a79128a795797f396cc7d82f79"
+}
