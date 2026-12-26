@@ -1,11 +1,13 @@
-# Source and preservation register
+# Implementation history and acknowledgments
 
-All 302 original Pass5 payload files are authentic, byte-identical recovered originals. They remain immutable. The original complete ZIP container byte stream did not survive; its historical digest is not assigned to the newly created container.
+The original experiment (Pass5) used a fixed CNN for each fold. The [payload manifest](provenance/original_Pass5_payload_manifest.json) records the 302 recovered files. The recovered archive was repacked, so its container checksum differs from that of the original archive.
 
-The new hybrid implementation parameterizes the training seed only. The exact diff against the original is supplied as `provenance/hybrid_seed_parameterization.diff`. Default-seed initial weights and historical restored outputs were checked against Pass5. No architecture or hyperparameter search occurred.
+The paired replication (Pass6) varied the [training seed](provenance/hybrid_seed_parameterization.diff) and kept the CNNs fixed. The [training record](provenance/replication_lock.json) and [analysis record](provenance/analysis_lock.json) describe those historical runs. After an interruption, the saved pairs were used to regenerate the analysis and figures. The [recovery record](POST_INTERRUPTION_RECOVERY.md) distinguishes restored files from regenerated outputs.
 
-New executable components implement matched branch fitting, gradient/freeze checks, compact checkpoints, paired recovery, the five locked additional seed replicates, statistical analysis, independent sklearn/model readbacks, costs, figures and packaging. The nine original training/core source files were hashed before full fits. The statistical implementation was separately hashed before aggregate new outer-test metrics. Reporting, export layout and packaging were added without changing any fit.
+The [later experiments](revisions/icrest2027_r2_r3/README.md) added the held-out source evaluation and a reference CNN trained for each seed and fold. Their frozen configuration records the hashes of the original inputs, including the internal manifests.
 
-Compact checkpoints store the exact authenticated CNN once per pair and ordered trainable branch tensors for H1/A1. Tensor order, shape and full model hashes are checked at restore. This is a new lossless serialization of newly trained weights, not a reconstructed historical checkpoint. Optimizer slots are not delivered; interrupted fits restart from the original seed.
+For public use, the controller saves checkpoints locally. The private upload routine and report packaging scripts have been removed. The [fresh-run check](src/lock_protocol.py) verifies the local controller against its own digest and the other eight training files against the historical record. The original locks are preserved. The public index combines selected identity fields with the saved partition assignments.
 
-The seven original Pass5 figure sets are preserved byte-identically. Four new Pass6 figure sets derive only from independently verified complete results. Recovered originals, newly executed results and derived packaging are identified in `FINAL_Preservation_Change_Manifest.csv`. No unexecuted output is assigned an invented score or hash.
+## Acknowledgments
+
+The study uses the handwriting image collection described by Isa, Rahimi, Ramlan and Sulaiman (2019). Sarosh Jawed used OpenAI ChatGPT and Codex for implementation, experiment execution, computational checks and drafting. The authors are responsible for the findings. No open-source license has been assigned.

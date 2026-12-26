@@ -1,33 +1,46 @@
-# Handwriting image classification and attention ablation
+# Handwriting classification under duplicate and source controls
 
-This research with Dr. Taufique Sayeed at Emporia State University compares a reference convolutional neural network (CNN) with two variants for classifying handwriting images as Corrected, Normal or Reversal. It includes the experiments for reviewer points 2 and 3 of ICREST 2027 paper 514.
+**ICREST 2027, Paper 514**
 
-## Method
+*Leakage-Controlled Classification of Reversed and Corrected Handwriting Images: An Attention Ablation in Dyslexia-Related Research*
 
-The curated set contains 6,563 images. The fixed five-fold evaluation kept operational duplicate and mirror groups together. H1 adds a gated correction to the frozen CNN logits using spatial features and self-attention. A1 uses the same spatial branch with the attention update disabled during training and evaluation. See the [algorithm and architecture](ALGORITHM.md) for the original design.
+Taufique Sayeed, Md Nasim Fardous Zim and Sarosh Jawed
 
-## Results
+The study asks whether self-attention improves the classification of handwritten letters when related images stay together during evaluation. The labels describe the appearance of individual images. They cannot establish whether a writer has dyslexia.
 
-The reviewer comparison matched the original five folds and five seeds. It used 25 reference CNN fits and 50 archived H1/A1 evaluations on the same test rows.
+## Materials for Section IV-D
 
-| Model | Mean accuracy | Mean fold macro-F1 |
+| Material | Where to find it |
+| --- | --- |
+| File-level index | [6,563 images](index/subset.csv) and [column definitions](index/README.md) |
+| Model code | [Reference CNN](src/cnn_reference.py), [correction branch](src/hybrid.py) and [matched training](src/pair_train.py) |
+| Experiment settings | [Branch training](protocol.json), [source and reference comparisons](revisions/icrest2027_r2_r3/config/protocol.json) and [dependencies](revisions/icrest2027_r2_r3/config/requirements.txt) |
+| Evaluation | [Experiment code](revisions/icrest2027_r2_r3/code/), [split counts](revisions/icrest2027_r2_r3/tables/partition_audit.csv) and [results tables](revisions/icrest2027_r2_r3/tables/) |
+
+## What changed when attention was removed?
+
+The five test folds keep all images in each of 5,568 duplicate groups together. H1 adds a gated correction to the scores of a frozen CNN. A1 trains the same branch with the attention update disabled from the start.
+
+| Model | Mean accuracy | Mean macro-F1 |
 | --- | ---: | ---: |
 | Reference CNN | 89.44% | 0.8941 |
-| H1, attention enabled | 91.27% | 0.9127 |
-| A1, attention disabled | 91.57% | 0.9156 |
+| H1, with attention | 91.27% | 0.9127 |
+| A1, without attention | 91.57% | 0.9156 |
 
-Both variants exceeded the reference on every seed. A1 scored slightly higher than H1, so the comparison gives no evidence that attention improved performance. In the leave-one-source-out evaluation, a new backbone was trained for each held-out source and shared by H1 and A1. Duplicate and mirror groups touching that source were excluded from fitting and validation. Accuracy ranged from 3.66% to 46.86% for H1 and 3.66% to 50.17% for A1.
+For each seed, accuracy pools the test images and macro-F1 averages the five fold scores. The table averages over five seeds. A1 had slightly higher macro-F1 in [all five comparisons](revisions/icrest2027_r2_r3/tables/R3_seed_metrics.csv). H1 and A1 share the same frozen CNN within each fold. The reference CNN was trained afresh for each seed and fold, so the full difference from the reference cannot be attributed to the branch alone.
 
-The source labels come from filenames and differ in class composition. The findings apply to the recorded images, folds and fits. The image labels do not establish diagnoses, and the study does not establish performance on unseen writers or in clinical settings.
+Performance fell when the test images came from a [source excluded from training](revisions/icrest2027_r2_r3/tables/R2_source_results.csv). Giving each source equal weight, mean accuracy was 26.5% for H1 and 22.4% for A1. Sources were inferred from filename patterns and differ in class composition. Neither evaluation establishes performance on unseen writers.
 
-## Reproduction
+## Check the results
 
-- [Reviewer experiments](revisions/icrest2027_r2_r3/README.md) has the aggregate tables, pinned environment and exact reproduction commands.
-- [Earlier experiments](REPRODUCTION_GUIDE.md), [recorded results](FINAL_Results_and_Ablations.csv) and [figures](figures/) document the original work.
-- The [public verification instructions](revisions/icrest2027_r2_r3/README.md#verify-without-study-data) check the published tables and run the existing synthetic statistics check without study data or training.
+From the repository root, run the following with Python 3.12. The first command needs only the standard library.
 
-## Attribution and access
+```sh
+python -B tools/verify_index.py
+python -m pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 scikit-learn==1.8.0
+python -B tests/verify_public.py
+```
 
-The data, architecture, prior analyses and manuscript are credited to their original contributors. The [source and preservation register](SOURCE_CHANGE_REGISTER.md) documents the historical implementation. Sarosh Jawed used OpenAI ChatGPT/Codex for reviewer-experiment implementation, execution, computational checks and drafting. The authors retain responsibility for the findings, dataset citation, authorship and venue disclosures.
+The [reconstruction instructions](index/README.md) explain how to recover the study inputs from a local copy of the original release. The [model description](ALGORITHM.md), [figure instructions](FIGURE_REPRODUCTION.md) and [experiment guide](revisions/icrest2027_r2_r3/README.md) cover the analyses. The original images, fitted weights and individual predictions are excluded. Replaying historical fits requires the corresponding research archives.
 
-Full reproduction requires restricted inputs held by the research team. Dataset, grouping index and checkpoint redistribution require separate authorization. No open-source license has been assigned.
+See [implementation history and acknowledgments](SOURCE_CHANGE_REGISTER.md) for the original runs, later comparisons and tool use.

@@ -10,8 +10,4 @@ Derived analysis, independent model readback QC, figures and current-runtime inf
 
 Earlier 10 original unit tests, 357 numerical checks, five new unit tests, the disposable paired two-epoch smoke and the standalone paired-checkpoint replay were observed as passing before the reset; their original temporary QC logs were lost. They are historical Work-log evidence, not invented recovered raw artifacts. The training lock retains its original test/smoke hash references. Newly regenerated unit-test, statistical and model-readback evidence is separately supplied. No smoke fitting was repeated. The complete trained checkpoint and prediction evidence remains authentic.
 
-Changed nontraining source files relative to the saved checkpoint:
-- src/figures_pass6.py
-- src/independent_replication_qc.py
-- src/package_final.py
-- src/write_final_reports.py
+The [source comparison](provenance/source_restoration_diffs.patch) covers the figure generator and independent verification code. Private reporting and packaging utilities are omitted.

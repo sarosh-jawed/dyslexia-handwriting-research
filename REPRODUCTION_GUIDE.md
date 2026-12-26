@@ -1,16 +1,16 @@
-# Final locked CNN–Transformer attention replication
+# Reproducing the original branch comparison
 
-This is executable Linux/Python 3.12 CPU research code for the frozen 6,563-image study. The five additional base seeds are 1042, 2042, 3042, 4042 and 5042. Each uses all five original folds and paired H1/A1 arms: 50 full branch fits. No best-seed model is selected. Read the final advisor summary and separate private QC for the actual completed results.
+For the [public index and reconstruction steps](index/README.md), no archived model is needed. The [later paper experiments](revisions/icrest2027_r2_r3/README.md) have separate instructions. This guide covers the original 25 paired runs of H1 and A1 using the saved CNN for each fold.
 
-## Recover the original data and trained CNN controls
+## Original CNN controls
 
-Download the twelve `Pass5_Recovered_Verified.zip.partNNN` files and `Pass5_Recovery_Parts_Manifest.json` into one folder. Keep the exact names. Use the standard-library helper (Windows/macOS/Linux):
+Researchers with access to the 12 private archive parts can place them alongside the [parts manifest](recovered_pass5/Pass5_Recovery_Parts_Manifest.json) and run
 
-```bash
+```sh
 python src/reassemble_verified_parts.py --manifest /path/Pass5_Recovery_Parts_Manifest.json
 ```
 
-It checks every part, joined SHA-256 and ZIP CRC. Extract the resulting ZIP. Its root is `Dyslexia_Pass5_Recovered_Verified`. All 302 original payload sizes and hashes match; the ZIP container itself is newly repacked and has a new digest. Never use the old truncated 71,157,213-byte archive. The authoritative raw inputs and original CNNs are supplied privately; no external download or new CNN training is required.
+Extract the verified ZIP outside the repository. The recovered directory contains the original data and CNN controls.
 
 ## Fresh reproduction without overwriting accepted work
 
@@ -23,17 +23,16 @@ cd /absolute/path/new_pass6_run
 python src/audit_pass5.py
 python src/run_smoke.py
 python src/lock_protocol.py
-python src/run_replication.py --no-persistent-save
+python src/run_replication.py
 python src/analyze_replication.py
 python src/independent_replication_qc.py
 python src/measure_costs.py
 python src/figures_pass6.py
-python src/write_final_reports.py
 ```
 
 `prepare_workspace.py` checks all original payload hashes, copies the fixed data/controls and creates an empty results directory. `run_smoke.py` runs five targeted unit tests and both two-epoch smoke arms using only fit/inner-validation rows. Smoke weights are discarded. `lock_protocol.py` rejects changed training sources or data. No newly predicted test score is used to choose settings.
 
-The controller trains H1 then A1 for each base/fold pair. Both arms get the same seeds, fixed memberships, optimizer and stopping opportunities. The predeclared per-fit limit is 600 seconds; the controller wall-time limit is four hours per invocation. A budget failure is recorded as incomplete, never completed. Each completed pair has an independently usable model ZIP under 8 MiB. The Work execution additionally saved each pair persistently; ordinary reproductions use `--no-persistent-save` and do not require connected services.
+The controller trains H1 then A1 for each base/fold pair. Both arms get the same seeds, fixed memberships, optimizer and stopping opportunities. The predeclared per-fit limit is 600 seconds; the controller wall-time limit is four hours per invocation. A budget failure is recorded as incomplete, never completed. Each completed pair has an independently usable model ZIP under 8 MiB. The public controller saves each pair locally.
 
 To resume after interruption:
 
@@ -58,4 +57,4 @@ The frozen CNN state is restored first; ordered branch tensors are then restored
 
 `FINAL_Results_and_Ablations.csv` separates verified Pass5 results from all five new replicates. The primary effect averages paired fold differences within each replicate, then averages the five replicate means. Seed variability and component-conditional uncertainty are distinct. Folds and repeated predictions are not new independent subjects. The original CNN stays frozen, including BatchNorm statistics; A1 cancels self-attention during fitting. Inference-only masking is a different perturbation and is not the primary attention control.
 
-The saved visual labels are Corrected, Normal and Reversal, not clinical diagnoses. Writer independence, source-generalization and a population-level benefit are not established. No manuscript, public repository, professor communication, MP1 or MP2 changes are part of this code.
+The saved visual labels are Corrected, Normal and Reversal, not clinical diagnoses. Writer independence, source-generalization and a population-level benefit are not established.

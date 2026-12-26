@@ -1,6 +1,10 @@
-# ICREST 2027 paper 514 reviewer experiments
+# ICREST 2027 Paper 514 experiments
+
+The [public subset index](../../index/README.md) identifies the input files and the exact assignments for all ten experiments.
 
 ## Recorded results
+
+- [Per-seed results](tables/R3_seed_metrics.csv) and [partition counts](tables/partition_audit.csv).
 
 - [Held-out source accuracy and macro-F1](tables/R2_source_results.csv). Macro-F1 is reported for both the full three-label set and the labels observed in each source.
 - [Five-seed matched model summaries](tables/R3_model_summary.csv). Each seed pools accuracy across test images and averages macro-F1 across its five folds.

@@ -1,5 +1,16 @@
-# Figure source and inputs
+# Regenerating the figures
 
-The archive contains complete generation source and the exact aggregate inputs. All seven Pass5 SVG/PDF/PNG sets are byte-identical recovered originals. To regenerate their layout, use the supplied `Pass5/figures/export_figures_reliably.py` with the pinned environment; original export instructions and captions are preserved. Regenerated containers may have different metadata, so preserved original hashes remain authoritative.
+The [figure directory](figures/) contains the published repository graphics in SVG, PDF and PNG. Use a disposable copy of the repository to regenerate the plots because the second script writes to the existing Pass6 directory. Install NumPy, pandas, SciPy, Matplotlib and Pillow first.
 
-From the extracted `Pass6` directory run `python src/figures_pass6.py` after installing the source package's pinned requirements and scipy. Exports go to `figures/Pass6`: four new figures, each editable SVG, vector PDF and lossless 600-DPI PNG. Captions identify conditioning, seed ranges, class regressions and cost definitions. Dependency manifests bind plots to real verified results. `src/figure_qa.py` additionally expects the immutable recovered reference at `Pass6/reference` for preservation checks; generation itself needs only the included aggregate inputs. Fonts are DejaVu Sans; SVG text remains editable and PDF fonts are embedded.
+From the repository root on Linux, run
+
+```sh
+export MPLBACKEND=Agg
+cp Pass5_Hybrid_Results.csv figure_generation/Pass5/Dyslexia_Pass5_Hybrid_Results.csv
+python -B figure_generation/Pass5/figures/export_figures_reliably.py
+python -B src/figures_pass6.py
+```
+
+The first script produces seven plots under figure_generation/Pass5/figures. The second generates four under figures/Pass6. Both use the recorded aggregate inputs. File metadata and rendering can vary by environment.
+
+The [architecture drawing](figures/Architecture/) has a separate source script that uses CairoSVG and Pillow. The historical preservation checks in src/figure_qa.py also require the original reference archive.

@@ -38,3 +38,5 @@ Thumbs.db
 !/revisions/icrest2027_r2_r3/tables/R2_source_results.csv
 !/revisions/icrest2027_r2_r3/tables/R3_model_summary.csv
 !/revisions/icrest2027_r2_r3/tables/R3_effects.csv
+!/revisions/icrest2027_r2_r3/tables/R3_seed_metrics.csv
+!/revisions/icrest2027_r2_r3/tables/partition_audit.csv

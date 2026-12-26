@@ -65,12 +65,12 @@ The training procedure uses Adam (learning rate 0.001, clip norm 1), batch size 
 
 | Model | Pooled accuracy | Mean fold macro-F1 |
 | --- | ---: | ---: |
-| Verified CNN | 90.1569% | 0.901142 |
+| Frozen CNN, one run across five folds | 90.1569% | 0.901142 |
 | H1, original Pass 5 run | 91.4978% | 0.914773 |
 | H1, Pass 6 five-seed mean | 91.2692% | 0.912651 |
 | A1, Pass 6 five-seed mean | **91.5709%** | **0.915581** |
 
-The additional spatial branch improved the fixed-fold result relative to the saved CNN. A1 outperformed H1 across all five seed-level averages, so this study does **not** establish that self-attention caused the improvement. The Normal class lost recall, and the added branch increased parameter count and CPU inference latency. These are fixed-dataset research results, not evidence of generalization to independent writers or clinical settings.
+The frozen CNN above supplied the features for both branches. The paper also reports a separately trained five-seed reference CNN (89.44% accuracy). These figures summarize different sets of runs. A1 averaged slightly higher macro-F1 than H1 for each of the five seeds. The branch adds parameters and increases inference time. The grouped evaluation does not establish generalization to independent writers.
 
 ## Code locations
 
